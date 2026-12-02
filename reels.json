@@ -1,5 +1,130 @@
 [
   {
+    "title": "NIMCET Straight Lines: The Perpendicular Drop Hack!",
+    "topic": "Maths • Straight Lines",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_1435_maths.mp4"
+  },
+  {
+    "title": "NIMCET Vectors: Triple Product Box Hack!",
+    "topic": "Maths • Vectors",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_1434_maths.mp4"
+  },
+  {
+    "title": "NIMCET Conics: Parabola Focal Distance Hack!",
+    "topic": "Maths • Conic Sections",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_1433_maths.mp4"
+  },
+  {
+    "title": "NIMCET Reasoning: Seating Anchor & Direction Hack!",
+    "topic": "Reasoning • Logical Reasoning",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_1432_reasoning.mp4"
+  },
+  {
+    "title": "NIMCET Calculus: ILATE & Substitution Hack!",
+    "topic": "Maths • Integration",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_1431_maths.mp4"
+  },
+  {
+    "title": "NIMCET Stats: Grouped Mean & Variance Shortcut!",
+    "topic": "Maths • Probability & Statistics",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_1430_maths.mp4"
+  },
+  {
+    "title": "NIMCET Sets: The Venn Overlap Hack!",
+    "topic": "Maths • Sets, Relations & Functions",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_1429_maths.mp4"
+  },
+  {
+    "title": "NIMCET Calculus: Tangent & Maxima Hack!",
+    "topic": "Maths • Differentiation",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_1428_maths.mp4"
+  },
+  {
+    "title": "NIMCET Reasoning: Blood Relations Tree Hack!",
+    "topic": "Reasoning • Logical Reasoning",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_1427_reasoning.mp4"
+  },
+  {
+    "title": "NIMCET Sequences: AM-GM-HM Inequality Hack!",
+    "topic": "Maths • Sequences & Series",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_1426_maths.mp4"
+  },
+  {
+    "title": "NIMCET ITF: Principal Value & Swap Hack!",
+    "topic": "Maths • Inverse Trigonometry",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_1425_maths.mp4"
+  },
+  {
+    "title": "NIMCET Calculus: Even & Odd Integral Hack!",
+    "topic": "Maths • Integration",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_1424_maths.mp4"
+  },
+  {
+    "title": "NIMCET Computer: 8421 Bit Grouping Hack!",
+    "topic": "Computer • Number Systems",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_1423_computer.mp4"
+  },
+  {
+    "title": "NIMCET DI: Table Approximation Hack!",
+    "topic": "Reasoning • Data Interpretation",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_1422_reasoning.mp4"
+  },
+  {
+    "title": "NIMCET Complex: Argand & De Moivre Hack!",
+    "topic": "Maths • Complex Numbers & Quadratics",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_1421_maths.mp4"
+  },
+  {
+    "title": "NIMCET Trig: General Solution Hack!",
+    "topic": "Maths • Trigonometry",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_1420_maths.mp4"
+  },
+  {
+    "title": "NIMCET Conics: Ellipse vs Hyperbola Hack!",
+    "topic": "Maths • Conic Sections",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_1419_maths.mp4"
+  },
+  {
+    "title": "NIMCET Boolean: De Morgan & Value Substitution Hack!",
+    "topic": "Computer • Boolean Algebra",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_1418_computer.mp4"
+  },
+  {
+    "title": "NIMCET Quant: Successive Ratio Hack!",
+    "topic": "Reasoning • Quant Aptitude",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_1417_reasoning.mp4"
+  },
+  {
+    "title": "NIMCET Relations: The Function Counting Hack!",
+    "topic": "Maths • Sets, Relations & Functions",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_1416_maths.mp4"
+  },
+  {
+    "title": "NIMCET Matrices: Adjoint Power Hack!",
+    "topic": "Maths • Matrices & Determinants",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_1415_maths.mp4"
+  },
+  {
+    "title": "NIMCET Trig: Double Angle & Identity Hack!",
+    "topic": "Maths • Trigonometry",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_1414_maths.mp4"
+  },
+  {
+    "title": "NIMCET OS: Process Thread & Scheduling Hack!",
+    "topic": "Computer • Operating System",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_1413_computer.mp4"
+  },
+  {
+    "title": "NIMCET Time & Work: LCM & Efficiency Hack!",
+    "topic": "Reasoning • Quant Aptitude",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_1412_reasoning.mp4"
+  },
+  {
+    "title": "NIMCET Reasoning: Statement & Truth Hack!",
+    "topic": "Maths • Mathematical Reasoning",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_1411_maths.mp4"
+  },
+  {
     "title": "NIMCET Determinants: The Pivot Row Hack!",
     "topic": "Maths • Matrices & Determinants",
     "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_1410_maths.mp4"

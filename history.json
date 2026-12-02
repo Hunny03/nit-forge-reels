@@ -1,6 +1,6 @@
 {
   "cycle": 22,
-  "total": 1385,
+  "total": 1410,
   "done": [
     "r041",
     "c058",
@@ -15,7 +15,32 @@
     "r038",
     "c055",
     "eng_prepo_idiom_trick",
-    "m006"
+    "m006",
+    "m028",
+    "r044",
+    "c053",
+    "eng_sva_trick",
+    "m022",
+    "m017",
+    "r043",
+    "c060",
+    "m010",
+    "m029",
+    "m005",
+    "r046",
+    "c059",
+    "r047",
+    "m031",
+    "m023",
+    "r036",
+    "c052",
+    "r049",
+    "m032",
+    "m009",
+    "r040",
+    "c056",
+    "m008",
+    "m012"
   ],
   "titles": [
     {
@@ -8300,22 +8325,197 @@
       "title": "NIMCET Sequences: AP vs GP Ratio Hack!",
       "topic": "AP and GP",
       "cycle": 22
+    },
+    {
+      "id": "m028",
+      "title": "NIMCET Area: The Right-Minus-Left Hack!",
+      "topic": "Area under curves",
+      "cycle": 22
+    },
+    {
+      "id": "r044",
+      "title": "NIMCET Syllogisms: The Venn Region Hack!",
+      "topic": "Syllogisms",
+      "cycle": 22
+    },
+    {
+      "id": "c053",
+      "title": "NIMCET Computer: CPU & Cache Hierarchy Hack!",
+      "topic": "Computer organization",
+      "cycle": 22
+    },
+    {
+      "id": "eng_sva_trick",
+      "title": "NIMCET English: Subject Verb Agreement Hack!",
+      "topic": "Subject-Verb Agreement Traps",
+      "cycle": 22
+    },
+    {
+      "id": "m022",
+      "title": "NIMCET Limits: The L'Hopital Power Hack!",
+      "topic": "Limits",
+      "cycle": 22
+    },
+    {
+      "id": "m017",
+      "title": "NIMCET Heights: The Shadow Height Trick!",
+      "topic": "Heights and distances",
+      "cycle": 22
+    },
+    {
+      "id": "r043",
+      "title": "NIMCET Directions: The Pythagoras Shortest Path Hack!",
+      "topic": "Directions",
+      "cycle": 22
+    },
+    {
+      "id": "c060",
+      "title": "NIMCET MS Office: The Shortcut & Suite Hack!",
+      "topic": "MS Office, internet and software",
+      "cycle": 22
+    },
+    {
+      "id": "m010",
+      "title": "NIMCET Binomial: The General & Middle Term Hack!",
+      "topic": "Binomial expansion",
+      "cycle": 22
+    },
+    {
+      "id": "m029",
+      "title": "NIMCET Differential Equations: The Integrating Factor Hack!",
+      "topic": "Differential equations",
+      "cycle": 22
+    },
+    {
+      "id": "m005",
+      "title": "NIMCET Complex & Quadratics: Wavy Curve Hack!",
+      "topic": "Inequalities",
+      "cycle": 22
+    },
+    {
+      "id": "r046",
+      "title": "NIMCET Puzzles: The Matrix Grid Hack!",
+      "topic": "Puzzles",
+      "cycle": 22
+    },
+    {
+      "id": "c059",
+      "title": "NIMCET Data Structures: Stack Queue & Tree Hack",
+      "topic": "Data structures basics",
+      "cycle": 22
+    },
+    {
+      "id": "r047",
+      "title": "NIMCET Venn: The Set Intersection Hack!",
+      "topic": "Venn diagrams",
+      "cycle": 22
+    },
+    {
+      "id": "m031",
+      "title": "NIMCET 3D Geo: Distance & Angle Flash Hack!",
+      "topic": "Three dimensional geometry",
+      "cycle": 22
+    },
+    {
+      "id": "m023",
+      "title": "NIMCET Calculus: Modulus Continuity & Diff Hack!",
+      "topic": "Continuity and differentiability",
+      "cycle": 22
+    },
+    {
+      "id": "r036",
+      "title": "NIMCET CI vs SI: The 2-Year Difference Hack!",
+      "topic": "Profit, loss, SI and CI",
+      "cycle": 22
+    },
+    {
+      "id": "c052",
+      "title": "NIMCET Computer: Universal Gates & Truth Hack!",
+      "topic": "Logic gates",
+      "cycle": 22
+    },
+    {
+      "id": "r049",
+      "title": "NIMCET Data Sufficiency: Statement Elimination Hack!",
+      "topic": "Data sufficiency and deduction",
+      "cycle": 22
+    },
+    {
+      "id": "m032",
+      "title": "NIMCET Probability: The Bayes Reverse Flash Hack!",
+      "topic": "Probability",
+      "cycle": 22
+    },
+    {
+      "id": "m009",
+      "title": "NIMCET P&C: Circular & Repeated Hack!",
+      "topic": "Circular and repeated arrangements",
+      "cycle": 22
+    },
+    {
+      "id": "r040",
+      "title": "NIMCET Number Series: The Gap & Ratio Hack!",
+      "topic": "Number series",
+      "cycle": 22
+    },
+    {
+      "id": "c056",
+      "title": "NIMCET DBMS: Normalization & Keys Hack!",
+      "topic": "DBMS basics",
+      "cycle": 22
+    },
+    {
+      "id": "m008",
+      "title": "NIMCET Permutations: The Order Hack!",
+      "topic": "Permutations and combinations",
+      "cycle": 22
+    },
+    {
+      "id": "m012",
+      "title": "NIMCET Determinants: The Pivot Row Hack!",
+      "topic": "Determinants",
+      "cycle": 22
     }
   ],
   "used_topics": [
+    "computer|boolean algebra|logic gates",
+    "computer|computer organization|computer organization",
+    "computer|data structures|data structures basics",
+    "computer|dbms|dbms basics",
     "computer|dbms|sql",
+    "computer|ms office & internet|ms office, internet and software",
     "computer|networking|networking basics",
     "computer|programming|programming concepts in c",
     "english|active-passive & narration|tense-backshift & modal trick",
+    "english|grammar & error spotting|subject-verb agreement traps",
     "english|tenses & conditionals|conditional sentences shortcut",
     "english|vocabulary & usage|fixed prepositions & high-freq traps",
+    "maths|3d geometry|three dimensional geometry",
+    "maths|area & differential equations|area under curves",
+    "maths|area & differential equations|differential equations",
+    "maths|binomial theorem|binomial expansion",
     "maths|circles|circles",
+    "maths|complex numbers & quadratics|inequalities",
     "maths|complex numbers & quadratics|quadratic equations",
     "maths|differentiation|differentiation rules",
+    "maths|heights & distances|heights and distances",
+    "maths|limits & continuity|continuity and differentiability",
+    "maths|limits & continuity|limits",
+    "maths|matrices & determinants|determinants",
+    "maths|permutations & combinations|circular and repeated arrangements",
+    "maths|permutations & combinations|permutations and combinations",
+    "maths|probability & statistics|probability",
     "maths|sequences & series|ap and gp",
     "maths|trigonometry|triangle rules",
+    "reasoning|data interpretation|data sufficiency and deduction",
     "reasoning|logical reasoning|coding-decoding",
+    "reasoning|logical reasoning|directions",
+    "reasoning|logical reasoning|number series",
+    "reasoning|logical reasoning|puzzles",
+    "reasoning|logical reasoning|syllogisms",
+    "reasoning|logical reasoning|venn diagrams",
     "reasoning|quant aptitude|mixtures and number system",
+    "reasoning|quant aptitude|profit, loss, si and ci",
     "reasoning|quant aptitude|speed, distance and time"
   ],
   "used_sigs": [
@@ -8338,6 +8538,7 @@
     "05e9a92393ff",
     "060b2a175413",
     "0627aa346e8b",
+    "06cfd45021ca",
     "06f7ddde04e9",
     "06fa20afdee9",
     "072e15df73b5",
@@ -8395,6 +8596,7 @@
     "125954014049",
     "12de3c857944",
     "130be5d59945",
+    "133fc124de27",
     "13453149f5d0",
     "1354b747a19e",
     "136e3ad5047f",
@@ -8434,6 +8636,7 @@
     "1bd9263cb167",
     "1bdac7b43511",
     "1c610300110e",
+    "1c8ba716b110",
     "1c9857ff9b67",
     "1ca766448f10",
     "1cbbd8905ab3",
@@ -8545,6 +8748,7 @@
     "3343a945002f",
     "338d2ce8a98c",
     "339f5ffb5b57",
+    "33d3f5445cef",
     "33d4e7c88fea",
     "34113196a184",
     "3461dc23d5b7",
@@ -8667,6 +8871,7 @@
     "4bf25449d7eb",
     "4bf643497765",
     "4c0463882515",
+    "4c1771ee5066",
     "4c1a64478d8f",
     "4c255a730e89",
     "4cac1c2a23a9",
@@ -8692,6 +8897,7 @@
     "513162d8d54f",
     "513b6625925e",
     "514754b36b6f",
+    "51532babcfbf",
     "515dddc73306",
     "51783ff0caac",
     "51a73843c043",
@@ -8792,6 +8998,7 @@
     "68b28b48c31d",
     "68dcdae158bb",
     "690d485bb227",
+    "693abd5e500e",
     "698c992e618e",
     "698f2e3cf364",
     "69a2edc73dc0",
@@ -8889,6 +9096,7 @@
     "80faeeb52be8",
     "81c05d59024c",
     "81ca8ed46ab2",
+    "81d31ad67f66",
     "8224b2b3bb3f",
     "824af5aaf92e",
     "826a93f3cd49",
@@ -9046,6 +9254,7 @@
     "a4430bf894f1",
     "a467de30b455",
     "a46e8fcb58ec",
+    "a4b58f65960a",
     "a4cc4dca08d4",
     "a5202c40be7f",
     "a549aa834b1c",
@@ -9062,6 +9271,7 @@
     "a801d361e295",
     "a8432463811c",
     "a8a3acf47141",
+    "a93e4e2c9515",
     "a95b58c7e19b",
     "a96710e86d19",
     "a96bc4e819ca",
@@ -9107,6 +9317,7 @@
     "b1e03b129fac",
     "b1f3151c4503",
     "b21bde734c5c",
+    "b23409e3d9b0",
     "b25a395ac5ee",
     "b2cdee6b1fc4",
     "b3312642213a",
@@ -9168,6 +9379,7 @@
     "c2a6c1f3e17c",
     "c2cdd9fd2c5e",
     "c2de6016f79d",
+    "c3677b582808",
     "c3fc18294018",
     "c433bc8d6258",
     "c43de5b5b5f9",
@@ -9194,6 +9406,7 @@
     "c84b5259f29d",
     "c863d05ce266",
     "c873f7f12a78",
+    "c8851f4c2751",
     "c8c33047a3b6",
     "c8c7675e7a1c",
     "c9477e9e7182",
@@ -9206,6 +9419,7 @@
     "ca2db5434bea",
     "ca3e76e652f4",
     "ca8c263f247d",
+    "cab1ba4c89e1",
     "caba9e45d399",
     "cac37979bf11",
     "cac685539aaa",
@@ -9243,6 +9457,7 @@
     "d222a4f86715",
     "d23797974a99",
     "d23a8e24b218",
+    "d319ac2a83ef",
     "d3c8fa4956b6",
     "d3ecec28971d",
     "d3ed258e4aad",
@@ -9302,6 +9517,7 @@
     "de4dcd71ea37",
     "de5da2bac631",
     "de63805003d5",
+    "de709023216d",
     "de95c143d4c8",
     "dedf6f23b7f7",
     "df08f924ee48",
@@ -9318,6 +9534,7 @@
     "e229f0760ed6",
     "e25dfcfb738b",
     "e269a17ed50f",
+    "e2b6c131bfe5",
     "e2c89139cd00",
     "e32c4e775c21",
     "e387f9431398",
@@ -9328,6 +9545,7 @@
     "e44f57245879",
     "e45afcddf2d5",
     "e4600b404f80",
+    "e47f0b4fb821",
     "e51fc006dda6",
     "e642b7b00d40",
     "e67d2ccfd0a2",
@@ -9376,6 +9594,7 @@
     "f081533008b0",
     "f0b252562071",
     "f0d113d56e16",
+    "f0e3170b31de",
     "f0e517c09d70",
     "f100569b047b",
     "f153a6997145",

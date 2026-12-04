@@ -1,6 +1,6 @@
 {
   "cycle": 26,
-  "total": 1635,
+  "total": 1660,
   "done": [
     "c060",
     "eng_sva_trick",
@@ -9,7 +9,32 @@
     "r046",
     "c052",
     "eng_voice_narration_trick",
-    "m003"
+    "m003",
+    "m026",
+    "r048",
+    "c059",
+    "eng_tense_cond_trick",
+    "m022",
+    "m019",
+    "r038",
+    "c053",
+    "eng_prepo_idiom_trick",
+    "m025",
+    "m033",
+    "r037",
+    "c054",
+    "m017",
+    "m034",
+    "m024",
+    "r036",
+    "c055",
+    "m028",
+    "m006",
+    "m027",
+    "r044",
+    "c056",
+    "m011",
+    "m009"
   ],
   "titles": [
     {
@@ -9794,17 +9819,192 @@
       "title": "NIMCET Complex: 4-in-1 Flash Hack!",
       "topic": "Complex numbers",
       "cycle": 26
+    },
+    {
+      "id": "m026",
+      "title": "NIMCET Calculus: Substitution vs Parts Flash Hack!",
+      "topic": "Indefinite integration",
+      "cycle": 26
+    },
+    {
+      "id": "r048",
+      "title": "NIMCET Reasoning: DI Table Approximation Hack!",
+      "topic": "Data interpretation",
+      "cycle": 26
+    },
+    {
+      "id": "c059",
+      "title": "NIMCET Computer: Stack Queue & Tree Flash Hack!",
+      "topic": "Data structures basics",
+      "cycle": 26
+    },
+    {
+      "id": "eng_tense_cond_trick",
+      "title": "NIMCET English: Conditional Sentences Flash Hack!",
+      "topic": "Conditional Sentences Shortcut",
+      "cycle": 26
+    },
+    {
+      "id": "m022",
+      "title": "NIMCET Limits: Standard Formulas & L'Hopital Trick",
+      "topic": "Limits",
+      "cycle": 26
+    },
+    {
+      "id": "m019",
+      "title": "NIMCET Circles: Centre, Radius & Tangency Trick!",
+      "topic": "Circles",
+      "cycle": 26
+    },
+    {
+      "id": "r038",
+      "title": "NIMCET Speed: Relative & Average Speed Hack",
+      "topic": "Speed, distance and time",
+      "cycle": 26
+    },
+    {
+      "id": "c053",
+      "title": "NIMCET Computer: CPU & Cache Flash Hack!",
+      "topic": "Computer organization",
+      "cycle": 26
+    },
+    {
+      "id": "eng_prepo_idiom_trick",
+      "title": "NIMCET English: Fixed Prepositions Flash Hack",
+      "topic": "Fixed Prepositions & High-Freq Traps",
+      "cycle": 26
+    },
+    {
+      "id": "m025",
+      "title": "NIMCET Calculus: Slope, Tangent & Optima Flash Hack!",
+      "topic": "Applications of derivatives",
+      "cycle": 26
+    },
+    {
+      "id": "m033",
+      "title": "NIMCET Stats: Grouped Variance Flash Hack!",
+      "topic": "Statistics",
+      "cycle": 26
+    },
+    {
+      "id": "r037",
+      "title": "NIMCET Work: LCM Unit Method Flash Hack!",
+      "topic": "Time and work",
+      "cycle": 26
+    },
+    {
+      "id": "c054",
+      "title": "NIMCET OS: Process vs Thread Flash Hack!",
+      "topic": "Operating system basics",
+      "cycle": 26
+    },
+    {
+      "id": "m017",
+      "title": "NIMCET Heights & Distances: The Tan Ratio Hack!",
+      "topic": "Heights and distances",
+      "cycle": 26
+    },
+    {
+      "id": "m034",
+      "title": "NIMCET Logic: Converse & Contrapositive Flash Hack!",
+      "topic": "Mathematical reasoning",
+      "cycle": 26
+    },
+    {
+      "id": "m024",
+      "title": "NIMCET Diff: The Chain Rule Layer Hack!",
+      "topic": "Differentiation rules",
+      "cycle": 26
+    },
+    {
+      "id": "r036",
+      "title": "NIMCET Quant: CI minus SI 2 Years Hack",
+      "topic": "Profit, loss, SI and CI",
+      "cycle": 26
+    },
+    {
+      "id": "c055",
+      "title": "NIMCET Computer: OSI Layers & Protocols Hack!",
+      "topic": "Networking basics",
+      "cycle": 26
+    },
+    {
+      "id": "m028",
+      "title": "NIMCET Area: Top Minus Bottom Hack!",
+      "topic": "Area under curves",
+      "cycle": 26
+    },
+    {
+      "id": "m006",
+      "title": "NIMCET Seq: AP vs GP Ratio Hack!",
+      "topic": "AP and GP",
+      "cycle": 26
+    },
+    {
+      "id": "m027",
+      "title": "NIMCET Definite Integration: Even Odd Flash Hack!",
+      "topic": "Definite integration",
+      "cycle": 26
+    },
+    {
+      "id": "r044",
+      "title": "NIMCET Reasoning: Syllogism Venn Diagram Hack!",
+      "topic": "Syllogisms",
+      "cycle": 26
+    },
+    {
+      "id": "c056",
+      "title": "NIMCET DBMS: Keys & Normalization Flash Hack!",
+      "topic": "DBMS basics",
+      "cycle": 26
+    },
+    {
+      "id": "m011",
+      "title": "NIMCET Matrices: Inverse & Adjoint Flash Hack!",
+      "topic": "Matrices basics",
+      "cycle": 26
+    },
+    {
+      "id": "m009",
+      "title": "NIMCET Permutations: Circular & Repeated Hack!",
+      "topic": "Circular and repeated arrangements",
+      "cycle": 26
     }
   ],
   "used_topics": [
     "computer|boolean algebra|logic gates",
+    "computer|computer organization|computer organization",
+    "computer|data structures|data structures basics",
+    "computer|dbms|dbms basics",
     "computer|ms office & internet|ms office, internet and software",
+    "computer|networking|networking basics",
+    "computer|operating system|operating system basics",
     "english|active-passive & narration|tense-backshift & modal trick",
     "english|grammar & error spotting|subject-verb agreement traps",
+    "english|tenses & conditionals|conditional sentences shortcut",
+    "english|vocabulary & usage|fixed prepositions & high-freq traps",
+    "maths|area & differential equations|area under curves",
+    "maths|circles|circles",
     "maths|complex numbers & quadratics|complex numbers",
+    "maths|differentiation|applications of derivatives",
+    "maths|differentiation|differentiation rules",
+    "maths|heights & distances|heights and distances",
+    "maths|integration|definite integration",
+    "maths|integration|indefinite integration",
+    "maths|limits & continuity|limits",
+    "maths|mathematical reasoning|mathematical reasoning",
+    "maths|matrices & determinants|matrices basics",
+    "maths|permutations & combinations|circular and repeated arrangements",
     "maths|probability & statistics|probability",
+    "maths|probability & statistics|statistics",
+    "maths|sequences & series|ap and gp",
     "maths|trigonometry|trig equations",
-    "reasoning|logical reasoning|puzzles"
+    "reasoning|data interpretation|data interpretation",
+    "reasoning|logical reasoning|puzzles",
+    "reasoning|logical reasoning|syllogisms",
+    "reasoning|quant aptitude|profit, loss, si and ci",
+    "reasoning|quant aptitude|speed, distance and time",
+    "reasoning|quant aptitude|time and work"
   ],
   "used_sigs": [
     "00254c2a0f02",
@@ -9827,6 +10027,7 @@
     "05e9a92393ff",
     "060b2a175413",
     "0627aa346e8b",
+    "06c415b18a02",
     "06cfd45021ca",
     "06f7ddde04e9",
     "06fa20afdee9",
@@ -9866,6 +10067,7 @@
     "0d745783bc92",
     "0db60defa24a",
     "0decf3fcfbd4",
+    "0e07f4608dad",
     "0e23e58af9a8",
     "0e300fb977f5",
     "0e8a00d54028",
@@ -9982,10 +10184,12 @@
     "23094911bf93",
     "23863619d2cb",
     "23c5c0e95cbc",
+    "242a0a60cbb7",
     "246c8e621d14",
     "249c76bfe3dd",
     "24b7cf8cfbdb",
     "24c999eac745",
+    "251772d00e68",
     "25aa570568df",
     "25f6c46054f8",
     "260f37768c0e",
@@ -10149,6 +10353,7 @@
     "3f3f8545ab75",
     "3f923cef0305",
     "3f93a504d81a",
+    "3fef7f455cff",
     "3ff03d66a717",
     "400758e9b650",
     "402a57ec2de9",
@@ -10223,6 +10428,7 @@
     "4c1771ee5066",
     "4c1a64478d8f",
     "4c255a730e89",
+    "4c51ee3a5860",
     "4cac1c2a23a9",
     "4cec7e9eb104",
     "4d2e8e0b0c30",
@@ -10268,6 +10474,7 @@
     "53f7795ecc1e",
     "543b8c447060",
     "546a650f9b8e",
+    "5497b56f9954",
     "553d1159c945",
     "55502d7ed7e9",
     "556a70320a2e",
@@ -10307,6 +10514,7 @@
     "5b870013e621",
     "5c5a00796896",
     "5c6767a5733b",
+    "5c808bd3acc9",
     "5c8b2eef3be1",
     "5cae29516437",
     "5cd47e5d9886",
@@ -10408,6 +10616,7 @@
     "730108606064",
     "730a7947fc3c",
     "7316e1c0aa95",
+    "733b7588670a",
     "735a843390ae",
     "736bd7b8d76e",
     "73ac17c57079",
@@ -10434,6 +10643,7 @@
     "7815f321e6d7",
     "782fd69ccfac",
     "7864f589a777",
+    "7883a7d0ac25",
     "7915a5fd9c2c",
     "79265146d7cc",
     "798b816ccd8a",
@@ -10548,6 +10758,7 @@
     "9045ad6a3bed",
     "9050207bdaf5",
     "907240e2cbc1",
+    "907b93976fa0",
     "90cb3542d148",
     "90f6cd49296f",
     "9100d332bee8",
@@ -10632,6 +10843,7 @@
     "a0bfba2511ae",
     "a0ce279c11e8",
     "a0d89d585295",
+    "a10a345cf767",
     "a1217e713422",
     "a136380a7bc6",
     "a13e37b15014",
@@ -10670,6 +10882,7 @@
     "a801d361e295",
     "a8432463811c",
     "a8a3acf47141",
+    "a8df22314d39",
     "a93e4e2c9515",
     "a95b58c7e19b",
     "a96710e86d19",
@@ -10699,6 +10912,7 @@
     "adbfd3571a6f",
     "adfbb4a4b126",
     "ae17c3386da7",
+    "ae18345d6dd7",
     "ae345d024f80",
     "ae4f6c2f2e33",
     "aebfd42d8ae9",
@@ -11052,6 +11266,7 @@
     "f2c98bdc4ce4",
     "f2e2dd00367e",
     "f2f5b077aed4",
+    "f32d599c775f",
     "f3e164544e27",
     "f3e9ef605cc5",
     "f3f2f960a28a",

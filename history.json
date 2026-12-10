@@ -1,62 +1,23 @@
 {
-  "cycle": 35,
-  "total": 2258,
+  "cycle": 36,
+  "total": 2283,
   "done": [
-    "eng_prepo_idiom_trick",
-    "m029",
-    "m028",
-    "r036",
-    "c057",
-    "eng_sva_trick",
-    "m002",
-    "m011",
-    "r049",
-    "c052",
-    "eng_voice_narration_trick",
-    "m027",
-    "m014",
-    "r042",
-    "c054",
-    "eng_tense_cond_trick",
-    "m009",
-    "m008",
-    "r037",
-    "c059",
-    "m032",
-    "m034",
-    "m023",
-    "r041",
     "c051",
-    "m007",
-    "m013",
-    "m006",
-    "r038",
-    "c050",
-    "r043",
-    "m024",
-    "m021",
-    "r045",
-    "c056",
-    "m012",
-    "m025",
-    "m001",
-    "r039",
-    "c058",
+    "eng_sva_trick",
     "m026",
-    "m015",
-    "m022",
-    "r044",
+    "m028",
+    "r041",
     "c053",
-    "m018",
-    "m017",
+    "eng_prepo_idiom_trick",
     "m003",
-    "r040",
-    "c055",
-    "c060",
-    "m019",
-    "m033",
-    "r035",
-    "r046"
+    "m014",
+    "r044",
+    "c050",
+    "eng_tense_cond_trick",
+    "m034",
+    "m021",
+    "r042",
+    "c055"
   ],
   "titles": [
     {
@@ -13579,64 +13540,175 @@
       "title": "NIMCET Puzzles: The Matrix Grid Flash Hack!",
       "topic": "Puzzles",
       "cycle": 35
+    },
+    {
+      "id": "r048",
+      "title": "NIMCET DI: Table Approximation Flash Hack!",
+      "topic": "Data interpretation",
+      "cycle": 35
+    },
+    {
+      "id": "m030",
+      "title": "NIMCET Vectors: Triple Product Hack!",
+      "topic": "Vectors",
+      "cycle": 35
+    },
+    {
+      "id": "m020",
+      "title": "NIMCET Parabola: Standard Properties Flash Hack!",
+      "topic": "Parabola",
+      "cycle": 35
+    },
+    {
+      "id": "r047",
+      "title": "NIMCET Venn: Class Relation Flash Hack!",
+      "topic": "Venn diagrams",
+      "cycle": 35
+    },
+    {
+      "id": "m010",
+      "title": "NIMCET Binomial: General & Middle Term Flash Hack!",
+      "topic": "Binomial expansion",
+      "cycle": 35
+    },
+    {
+      "id": "m031",
+      "title": "NIMCET 3D Geometry: Distance & Angle Flash Hack!",
+      "topic": "Three dimensional geometry",
+      "cycle": 35
+    },
+    {
+      "id": "m016",
+      "title": "NIMCET ITF: Principal Ranges & Flash Hack!",
+      "topic": "Inverse trig functions",
+      "cycle": 35
+    },
+    {
+      "id": "m005",
+      "title": "NIMCET Complex: Wavy Curve Inequality Flash Hack!",
+      "topic": "Inequalities",
+      "cycle": 35
+    },
+    {
+      "id": "m004",
+      "title": "NIMCET Quadratics: Roots & Discriminant Flash Hack!",
+      "topic": "Quadratic equations",
+      "cycle": 35
+    },
+    {
+      "id": "c051",
+      "title": "NIMCET Computer: Boolean Algebra Flash Hack!",
+      "topic": "Boolean algebra",
+      "cycle": 36
+    },
+    {
+      "id": "eng_sva_trick",
+      "title": "NIMCET English: Subject-Verb Agreement Flash Hack!",
+      "topic": "Subject-Verb Agreement Traps",
+      "cycle": 36
+    },
+    {
+      "id": "m026",
+      "title": "NIMCET Integration: The ILATE & Substitution Hack!",
+      "topic": "Indefinite integration",
+      "cycle": 36
+    },
+    {
+      "id": "m028",
+      "title": "NIMCET Area: Curves Setup & Strip Hack!",
+      "topic": "Area under curves",
+      "cycle": 36
+    },
+    {
+      "id": "r041",
+      "title": "NIMCET Reasoning: Coding-Decoding Shift Flash Hack!",
+      "topic": "Coding-decoding",
+      "cycle": 36
+    },
+    {
+      "id": "c053",
+      "title": "NIMCET Computer: CPU & Cache Flash Hack!",
+      "topic": "Computer organization",
+      "cycle": 36
+    },
+    {
+      "id": "eng_prepo_idiom_trick",
+      "title": "NIMCET English: Fixed Prepositions Flash Hack!",
+      "topic": "Fixed Prepositions & High-Freq Traps",
+      "cycle": 36
+    },
+    {
+      "id": "m003",
+      "title": "NIMCET Complex: The 4-in-1 Master Map!",
+      "topic": "Complex numbers",
+      "cycle": 36
+    },
+    {
+      "id": "m014",
+      "title": "NIMCET Trigonometry: General Solutions Flash Hack!",
+      "topic": "Trig equations",
+      "cycle": 36
+    },
+    {
+      "id": "r044",
+      "title": "NIMCET Syllogism: Venn Overlap Flash Hack!",
+      "topic": "Syllogisms",
+      "cycle": 36
+    },
+    {
+      "id": "c050",
+      "title": "NIMCET Computer: Base Conversion Flash Hack",
+      "topic": "Number systems and binary",
+      "cycle": 36
+    },
+    {
+      "id": "eng_tense_cond_trick",
+      "title": "NIMCET English: Conditional Sentences Flash Hack!",
+      "topic": "Conditional Sentences Shortcut",
+      "cycle": 36
+    },
+    {
+      "id": "m034",
+      "title": "NIMCET Logic: Contrapositive & Negation Flash Hack!",
+      "topic": "Mathematical reasoning",
+      "cycle": 36
+    },
+    {
+      "id": "m021",
+      "title": "NIMCET Ellipse vs Hyperbola Flash Hack!",
+      "topic": "Ellipse and hyperbola",
+      "cycle": 36
+    },
+    {
+      "id": "r042",
+      "title": "NIMCET Blood Relations: Family Tree Flash Hack!",
+      "topic": "Blood relations",
+      "cycle": 36
+    },
+    {
+      "id": "c055",
+      "title": "NIMCET OSI & Protocols Flash Hack!",
+      "topic": "Networking basics",
+      "cycle": 36
     }
   ],
   "used_topics": [
     "computer|boolean algebra|boolean algebra",
-    "computer|boolean algebra|logic gates",
     "computer|computer organization|computer organization",
-    "computer|data structures|data structures basics",
-    "computer|dbms|dbms basics",
-    "computer|dbms|sql",
-    "computer|ms office & internet|ms office, internet and software",
     "computer|networking|networking basics",
     "computer|number systems|number systems and binary",
-    "computer|operating system|operating system basics",
-    "computer|programming|programming concepts in c",
-    "english|active-passive & narration|tense-backshift & modal trick",
     "english|grammar & error spotting|subject-verb agreement traps",
     "english|tenses & conditionals|conditional sentences shortcut",
     "english|vocabulary & usage|fixed prepositions & high-freq traps",
     "maths|area & differential equations|area under curves",
-    "maths|area & differential equations|differential equations",
-    "maths|circles|circles",
     "maths|complex numbers & quadratics|complex numbers",
     "maths|conic sections|ellipse and hyperbola",
-    "maths|differentiation|applications of derivatives",
-    "maths|differentiation|differentiation rules",
-    "maths|heights & distances|heights and distances",
-    "maths|integration|definite integration",
     "maths|integration|indefinite integration",
-    "maths|limits & continuity|continuity and differentiability",
-    "maths|limits & continuity|limits",
     "maths|mathematical reasoning|mathematical reasoning",
-    "maths|matrices & determinants|determinants",
-    "maths|matrices & determinants|matrices basics",
-    "maths|permutations & combinations|circular and repeated arrangements",
-    "maths|permutations & combinations|permutations and combinations",
-    "maths|probability & statistics|probability",
-    "maths|probability & statistics|statistics",
-    "maths|sequences & series|am-gm-hm",
-    "maths|sequences & series|ap and gp",
-    "maths|sets, relations & functions|relations and functions",
-    "maths|sets, relations & functions|sets and venn counting",
-    "maths|straight lines|straight lines",
-    "maths|trigonometry|triangle rules",
     "maths|trigonometry|trig equations",
-    "maths|trigonometry|trig identities",
-    "reasoning|data interpretation|data sufficiency and deduction",
     "reasoning|logical reasoning|blood relations",
     "reasoning|logical reasoning|coding-decoding",
-    "reasoning|logical reasoning|directions",
-    "reasoning|logical reasoning|number series",
-    "reasoning|logical reasoning|puzzles",
-    "reasoning|logical reasoning|seating arrangement",
-    "reasoning|logical reasoning|syllogisms",
-    "reasoning|quant aptitude|mixtures and number system",
-    "reasoning|quant aptitude|percentage, ratio and averages",
-    "reasoning|quant aptitude|profit, loss, si and ci",
-    "reasoning|quant aptitude|speed, distance and time",
-    "reasoning|quant aptitude|time and work"
+    "reasoning|logical reasoning|syllogisms"
   ],
   "used_sigs": [
     "00254c2a0f02",
@@ -13766,6 +13838,7 @@
     "125954014049",
     "1298df3a86d0",
     "12de3c857944",
+    "130a53f31335",
     "130be5d59945",
     "130fce8f4881",
     "133fc124de27",
@@ -14174,6 +14247,7 @@
     "4a34802faaf5",
     "4a7baae24e60",
     "4aa02bf28b67",
+    "4aa970866653",
     "4ab95597c1ce",
     "4ace5e820d8a",
     "4b2a584b9adc",
@@ -14243,6 +14317,7 @@
     "53d4bfb3e4d8",
     "53d9498a3d81",
     "53f7795ecc1e",
+    "54021650944e",
     "543b8c447060",
     "546a650f9b8e",
     "5497b56f9954",
@@ -14337,6 +14412,7 @@
     "6343dee68554",
     "6353b3b56cff",
     "636009003d1f",
+    "6370f0fb00f4",
     "639c58eefa35",
     "6427ae6898bd",
     "643084ee8e45",
@@ -14419,6 +14495,7 @@
     "708f2341737e",
     "70aef44f4950",
     "7100774e2bda",
+    "717542c5223b",
     "717d46a7cd2d",
     "71a05f7e75ab",
     "71b116424e61",
@@ -14648,6 +14725,7 @@
     "964f02f3a109",
     "967039c94fcc",
     "967e507a956b",
+    "969be52de3a0",
     "96ad8ea1c7fd",
     "96c0b80314f8",
     "96d21ff5d72e",
@@ -14923,6 +15001,7 @@
     "c2e0024261da",
     "c3076407af8b",
     "c3677b582808",
+    "c36dc8ccee9d",
     "c3c9f0ba977f",
     "c3fc18294018",
     "c433bc8d6258",
@@ -15128,6 +15207,7 @@
     "e06f37123fae",
     "e0813f7410f0",
     "e0ae90e90345",
+    "e11e22bd24d6",
     "e16b29b89c4d",
     "e1a56d32d72e",
     "e1b16bf11f82",
@@ -15224,6 +15304,7 @@
     "ee9e4457ce28",
     "eed56d59fa5e",
     "eed7373cf377",
+    "ef1e04a5d179",
     "ef3ab25884e3",
     "f0278bb2283c",
     "f0583f763dc8",

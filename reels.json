@@ -1,5 +1,130 @@
 [
   {
+    "title": "NIMCET Sequences: AM-GM-HM Rocket Hack!",
+    "topic": "Maths • Sequences & Series",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3158_maths.mp4"
+  },
+  {
+    "title": "CI vs SI 2-Year Rocket Hack",
+    "topic": "Reasoning • Quant Aptitude",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3157_reasoning.mp4"
+  },
+  {
+    "title": "NIMCET Relations: Counting & Mapping Rocket Hack!",
+    "topic": "Maths • Sets, Relations & Functions",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3156_maths.mp4"
+  },
+  {
+    "title": "NIMCET Conic: Parabola Focus & Latus Rectum Hack!",
+    "topic": "Maths • Conic Sections",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3155_maths.mp4"
+  },
+  {
+    "title": "NIMCET Trigonometry: Sum & Double Angle Rocket Hack!",
+    "topic": "Maths • Trigonometry",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3154_maths.mp4"
+  },
+  {
+    "title": "NIMCET Boolean: Universal Gates & Truth Table Hack",
+    "topic": "Computer • Boolean Algebra",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3153_computer.mp4"
+  },
+  {
+    "title": "NIMCET Reasoning: Coding-Decoding Shift & Opposite Hack!",
+    "topic": "Reasoning • Logical Reasoning",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3152_reasoning.mp4"
+  },
+  {
+    "title": "Ellipse vs Hyperbola Rocket Hack!",
+    "topic": "Maths • Conic Sections",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3151_maths.mp4"
+  },
+  {
+    "title": "NIMCET 3D Geometry: Distance & Angle Rocket Hack!",
+    "topic": "Maths • 3D Geometry",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3150_maths.mp4"
+  },
+  {
+    "title": "NIMCET Reasoning: Venn Diagram Region Rocket Hack!",
+    "topic": "Reasoning • Logical Reasoning",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3149_reasoning.mp4"
+  },
+  {
+    "title": "NIMCET Computer: MS Office & Web Mastery Hack!",
+    "topic": "Computer • MS Office & Internet",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3148_computer.mp4"
+  },
+  {
+    "title": "NIMCET Speed: Average Speed Rocket Hack!",
+    "topic": "Reasoning • Quant Aptitude",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3147_reasoning.mp4"
+  },
+  {
+    "title": "NIMCET Heights & Distances: The Tan Trick!",
+    "topic": "Maths • Heights & Distances",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3146_maths.mp4"
+  },
+  {
+    "title": "NIMCET Calculus: Even Odd Integral Rocket Hack!",
+    "topic": "Maths • Integration",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3145_maths.mp4"
+  },
+  {
+    "title": "NIMCET Matrices: Determinant Row-Operation Hack!",
+    "topic": "Maths • Matrices & Determinants",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3144_maths.mp4"
+  },
+  {
+    "title": "NIMCET DBMS: SQL JOIN & GROUP BY Rocket Hack!",
+    "topic": "Computer • DBMS",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3143_computer.mp4"
+  },
+  {
+    "title": "NIMCET Reasoning: Direction Pythagoras Rocket Hack!",
+    "topic": "Reasoning • Logical Reasoning",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3142_reasoning.mp4"
+  },
+  {
+    "title": "NIMCET Circles: Centre Radius & Tangent Rocket Hack!",
+    "topic": "Maths • Circles",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3141_maths.mp4"
+  },
+  {
+    "title": "NIMCET P&C: Circular & Repeated Code!",
+    "topic": "Maths • Permutations & Combinations",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3140_maths.mp4"
+  },
+  {
+    "title": "NIMCET Vectors: Triple Product Rocket Hack!",
+    "topic": "Maths • Vectors",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3139_maths.mp4"
+  },
+  {
+    "title": "NIMCET OS: Process vs Thread Speed Code!",
+    "topic": "Computer • Operating System",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3138_computer.mp4"
+  },
+  {
+    "title": "NIMCET Successive Percentage Net Effect Rocket Hack!",
+    "topic": "Reasoning • Quant Aptitude",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3137_reasoning.mp4"
+  },
+  {
+    "title": "NIMCET Bayes Theorem: The Reverse Probability Rocket Hack!",
+    "topic": "Maths • Probability & Statistics",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3136_maths.mp4"
+  },
+  {
+    "title": "NIMCET Trigonometry: General Solution Rocket Hack!",
+    "topic": "Maths • Trigonometry",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3135_maths.mp4"
+  },
+  {
+    "title": "NIMCET Calculus: Tangent Slope & Maxima Rocket Hack!",
+    "topic": "Maths • Differentiation",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3134_maths.mp4"
+  },
+  {
     "title": "NIMCET Computer: OSI & Protocols Rocket Hack!",
     "topic": "Computer • Networking",
     "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3133_computer.mp4"

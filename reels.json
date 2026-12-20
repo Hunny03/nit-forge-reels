@@ -1,5 +1,130 @@
 [
   {
+    "title": "NIMCET Boolean: De Morgan Laws & Reduction Hack!",
+    "topic": "Computer • Boolean Algebra",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3508_computer.mp4"
+  },
+  {
+    "title": "NIMCET Syllogisms: Venn Diagram Hack!",
+    "topic": "Reasoning • Logical Reasoning",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3507_reasoning.mp4"
+  },
+  {
+    "title": "NIMCET Sequences: AM-GM-HM Inequality Blitz!",
+    "topic": "Maths • Sequences & Series",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3506_maths.mp4"
+  },
+  {
+    "title": "NIMCET Area: Curve Intersection Shortcut!",
+    "topic": "Maths • Area & Differential Equations",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3505_maths.mp4"
+  },
+  {
+    "title": "NIMCET CI minus SI 2 Years Hack",
+    "topic": "Reasoning • Quant Aptitude",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3504_reasoning.mp4"
+  },
+  {
+    "title": "NIMCET Stack Queue & Trees Blitz!",
+    "topic": "Computer • Data Structures",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3503_computer.mp4"
+  },
+  {
+    "title": "NIMCET Reasoning: Seating Puzzle Table Blitz",
+    "topic": "Reasoning • Logical Reasoning",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3502_reasoning.mp4"
+  },
+  {
+    "title": "NIMCET Diff: Chain Rule Onion Trick!",
+    "topic": "Maths • Differentiation",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3501_maths.mp4"
+  },
+  {
+    "title": "NIMCET Reasoning: Logic & Contrapositive Blitz!",
+    "topic": "Maths • Mathematical Reasoning",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3500_maths.mp4"
+  },
+  {
+    "title": "NIMCET English: Subject-Verb Agreement Blitz!",
+    "topic": "English • Grammar & Error Spotting",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3499_english.mp4"
+  },
+  {
+    "title": "NIMCET SQL: Query Execution & Elimination Hack!",
+    "topic": "Computer • DBMS",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3498_computer.mp4"
+  },
+  {
+    "title": "NIMCET DI: Data Sufficiency Hack!",
+    "topic": "Reasoning • Data Interpretation",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3497_reasoning.mp4"
+  },
+  {
+    "title": "NIMCET Circles: Centre, Radius & Tangent Hack!",
+    "topic": "Maths • Circles",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3496_maths.mp4"
+  },
+  {
+    "title": "NIMCET Inv Trig: Principal Values & Hacks!",
+    "topic": "Maths • Inverse Trigonometry",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3495_maths.mp4"
+  },
+  {
+    "title": "NIMCET English: Conditionals Elimination Hack!",
+    "topic": "English • Tenses & Conditionals",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3494_english.mp4"
+  },
+  {
+    "title": "NIMCET Computer: Cache & AMAT Speed Hack!",
+    "topic": "Computer • Computer Organization",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3493_computer.mp4"
+  },
+  {
+    "title": "NIMCET Reasoning: Number Series Pattern Hack!",
+    "topic": "Reasoning • Logical Reasoning",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3492_reasoning.mp4"
+  },
+  {
+    "title": "NIMCET Conics: Ellipse vs Hyperbola Blitz!",
+    "topic": "Maths • Conic Sections",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3491_maths.mp4"
+  },
+  {
+    "title": "NIMCET Relations: Total Functions & Sets Hack!",
+    "topic": "Maths • Sets, Relations & Functions",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3490_maths.mp4"
+  },
+  {
+    "title": "NIMCET English: Voice & Narration Blitz!",
+    "topic": "English • Active-Passive & Narration",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3489_english.mp4"
+  },
+  {
+    "title": "NIMCET Computer: Hex Octal Fast Bridge!",
+    "topic": "Computer • Number Systems",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3488_computer.mp4"
+  },
+  {
+    "title": "NIMCET Reasoning: Coding & Opposite Pairs!",
+    "topic": "Reasoning • Logical Reasoning",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3487_reasoning.mp4"
+  },
+  {
+    "title": "NIMCET Limits: L'Hopital & Standard Blitz!",
+    "topic": "Maths • Limits & Continuity",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3486_maths.mp4"
+  },
+  {
+    "title": "NIMCET Heights: Elevation & Tan Ratio Hack!",
+    "topic": "Maths • Heights & Distances",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3485_maths.mp4"
+  },
+  {
+    "title": "NIMCET English: Fixed Preposition Hacks!",
+    "topic": "English • Vocabulary & Usage",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3484_english.mp4"
+  },
+  {
     "title": "NIMCET Quadratics: Roots & Discriminant Hack!",
     "topic": "Maths • Complex Numbers & Quadratics",
     "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3483_maths.mp4"

@@ -1,6 +1,6 @@
 {
   "cycle": 58,
-  "total": 3708,
+  "total": 3733,
   "done": [
     "m004",
     "r036",
@@ -34,7 +34,32 @@
     "m015",
     "m017",
     "r047",
-    "c060"
+    "c060",
+    "m034",
+    "m010",
+    "m005",
+    "r048",
+    "c057",
+    "r042",
+    "m020",
+    "m011",
+    "r040",
+    "c059",
+    "m003",
+    "m024",
+    "m012",
+    "r039",
+    "c055",
+    "m033",
+    "m022",
+    "m021",
+    "r045",
+    "m026",
+    "r046",
+    "m008",
+    "m031",
+    "r041",
+    "m014"
   ],
   "titles": [
     {
@@ -22257,14 +22282,167 @@
       "title": "NIMCET MS Office & Internet Blitz!",
       "topic": "MS Office, internet and software",
       "cycle": 58
+    },
+    {
+      "id": "m034",
+      "title": "NIMCET Logic: Converse & Contrapositive Blitz!",
+      "topic": "Mathematical reasoning",
+      "cycle": 58
+    },
+    {
+      "id": "m010",
+      "title": "NIMCET Binomial Theorem: Middle Term Blitz!",
+      "topic": "Binomial expansion",
+      "cycle": 58
+    },
+    {
+      "id": "m005",
+      "title": "NIMCET Complex Numbers: Wavy Curve Method Blitz!",
+      "topic": "Inequalities",
+      "cycle": 58
+    },
+    {
+      "id": "r048",
+      "title": "NIMCET DI: The Table Round-Off Blitz!",
+      "topic": "Data interpretation",
+      "cycle": 58
+    },
+    {
+      "id": "c057",
+      "title": "NIMCET SQL: JOIN & GROUP BY Blitz!",
+      "topic": "SQL",
+      "cycle": 58
+    },
+    {
+      "id": "r042",
+      "title": "NIMCET Blood Relations: Family Tree Symbols Blitz!",
+      "topic": "Blood relations",
+      "cycle": 58
+    },
+    {
+      "id": "m020",
+      "title": "NIMCET Conic Sections: Parabola Blitz!",
+      "topic": "Parabola",
+      "cycle": 58
+    },
+    {
+      "id": "m011",
+      "title": "NIMCET Matrices: Transpose, Adjoint & Inverse Blitz!",
+      "topic": "Matrices basics",
+      "cycle": 58
+    },
+    {
+      "id": "r040",
+      "title": "NIMCET Reasoning: Number Series Blitz!",
+      "topic": "Number series",
+      "cycle": 58
+    },
+    {
+      "id": "c059",
+      "title": "NIMCET DS: Stack vs Queue & Tree Blitz!",
+      "topic": "Data structures basics",
+      "cycle": 58
+    },
+    {
+      "id": "m003",
+      "title": "NIMCET Complex Numbers: Modulus & De Moivre Blitz!",
+      "topic": "Complex numbers",
+      "cycle": 58
+    },
+    {
+      "id": "m024",
+      "title": "NIMCET Differentiation: Chain Rule & Shortcuts Blitz!",
+      "topic": "Differentiation rules",
+      "cycle": 58
+    },
+    {
+      "id": "m012",
+      "title": "NIMCET Matrices: Determinant Pivot Blitz!",
+      "topic": "Determinants",
+      "cycle": 58
+    },
+    {
+      "id": "r039",
+      "title": "NIMCET Mixtures & Divisibility Blitz!",
+      "topic": "Mixtures and number system",
+      "cycle": 58
+    },
+    {
+      "id": "c055",
+      "title": "NIMCET Computer: OSI Layers & Protocol Blitz!",
+      "topic": "Networking basics",
+      "cycle": 58
+    },
+    {
+      "id": "m033",
+      "title": "NIMCET Statistics: Mean, Variance & Step Deviation Blitz!",
+      "topic": "Statistics",
+      "cycle": 58
+    },
+    {
+      "id": "m022",
+      "title": "NIMCET Limits: Standard Formulas & L'Hopital Blitz!",
+      "topic": "Limits",
+      "cycle": 58
+    },
+    {
+      "id": "m021",
+      "title": "NIMCET Conic Showdown: Ellipse vs Hyperbola Blitz!",
+      "topic": "Ellipse and hyperbola",
+      "cycle": 58
+    },
+    {
+      "id": "r045",
+      "title": "NIMCET Reasoning: Seating Setup Blitz!",
+      "topic": "Seating arrangement",
+      "cycle": 58
+    },
+    {
+      "id": "m026",
+      "title": "NIMCET Integration: Substitution vs ILATE Blitz!",
+      "topic": "Indefinite integration",
+      "cycle": 58
+    },
+    {
+      "id": "r046",
+      "title": "NIMCET Puzzles: The Matrix Grid Blitz!",
+      "topic": "Puzzles",
+      "cycle": 58
+    },
+    {
+      "id": "m008",
+      "title": "NIMCET Permutations & Combinations: nPr vs nCr Blitz!",
+      "topic": "Permutations and combinations",
+      "cycle": 58
+    },
+    {
+      "id": "m031",
+      "title": "NIMCET 3D Geometry: Distance & Angle Blitz!",
+      "topic": "Three dimensional geometry",
+      "cycle": 58
+    },
+    {
+      "id": "r041",
+      "title": "NIMCET Reasoning: Shift & Opposite Blitz!",
+      "topic": "Coding-decoding",
+      "cycle": 58
+    },
+    {
+      "id": "m014",
+      "title": "NIMCET Trigonometry: General Solutions Blitz!",
+      "topic": "Trig equations",
+      "cycle": 58
     }
   ],
   "used_topics": [
     "computer|boolean algebra|boolean algebra",
     "computer|boolean algebra|logic gates",
     "computer|computer organization|computer organization",
+    "computer|data structures|data structures basics",
     "computer|dbms|dbms basics",
+    "computer|dbms|sql",
     "computer|ms office & internet|ms office, internet and software",
+    "computer|networking|networking basics",
     "computer|number systems|number systems and binary",
     "computer|operating system|operating system basics",
     "computer|programming|programming concepts in c",
@@ -22272,24 +22450,46 @@
     "english|grammar & error spotting|subject-verb agreement traps",
     "english|tenses & conditionals|conditional sentences shortcut",
     "english|vocabulary & usage|fixed prepositions & high-freq traps",
+    "maths|3d geometry|three dimensional geometry",
     "maths|area & differential equations|area under curves",
     "maths|area & differential equations|differential equations",
+    "maths|binomial theorem|binomial expansion",
+    "maths|complex numbers & quadratics|complex numbers",
+    "maths|complex numbers & quadratics|inequalities",
     "maths|complex numbers & quadratics|quadratic equations",
+    "maths|conic sections|ellipse and hyperbola",
+    "maths|conic sections|parabola",
+    "maths|differentiation|differentiation rules",
     "maths|heights & distances|heights and distances",
     "maths|integration|definite integration",
+    "maths|integration|indefinite integration",
+    "maths|limits & continuity|limits",
+    "maths|mathematical reasoning|mathematical reasoning",
+    "maths|matrices & determinants|determinants",
+    "maths|matrices & determinants|matrices basics",
     "maths|permutations & combinations|circular and repeated arrangements",
+    "maths|permutations & combinations|permutations and combinations",
     "maths|probability & statistics|probability",
+    "maths|probability & statistics|statistics",
     "maths|sequences & series|am-gm-hm",
     "maths|sequences & series|ap and gp",
     "maths|sets, relations & functions|sets and venn counting",
     "maths|straight lines|straight lines",
     "maths|trigonometry|triangle rules",
+    "maths|trigonometry|trig equations",
     "maths|trigonometry|trig identities",
     "maths|vectors|vectors",
+    "reasoning|data interpretation|data interpretation",
     "reasoning|data interpretation|data sufficiency and deduction",
+    "reasoning|logical reasoning|blood relations",
+    "reasoning|logical reasoning|coding-decoding",
     "reasoning|logical reasoning|directions",
+    "reasoning|logical reasoning|number series",
+    "reasoning|logical reasoning|puzzles",
+    "reasoning|logical reasoning|seating arrangement",
     "reasoning|logical reasoning|syllogisms",
     "reasoning|logical reasoning|venn diagrams",
+    "reasoning|quant aptitude|mixtures and number system",
     "reasoning|quant aptitude|percentage, ratio and averages",
     "reasoning|quant aptitude|profit, loss, si and ci",
     "reasoning|quant aptitude|speed, distance and time"
@@ -22353,6 +22553,7 @@
     "0653373364cc",
     "065760b7d9c4",
     "06839cd88e21",
+    "06b65b251cad",
     "06c415b18a02",
     "06cfd45021ca",
     "06f7ddde04e9",
@@ -22863,6 +23064,7 @@
     "34a0b9aa2200",
     "34b927d52477",
     "34e9fcbf0642",
+    "350e7a49dacb",
     "35298b095a48",
     "3529ccbe92f2",
     "3559f152c1a5",
@@ -22944,6 +23146,7 @@
     "3b13cbb369dd",
     "3b22fade49ff",
     "3b6d9e7b2ec7",
+    "3b75bfccca77",
     "3b79b476238c",
     "3b85aaef850e",
     "3bcfe2b3f7ca",
@@ -23301,6 +23504,7 @@
     "5c808bd3acc9",
     "5c8b2eef3be1",
     "5cae29516437",
+    "5cb3a929554f",
     "5cba6af99721",
     "5cd47e5d9886",
     "5ced9b908e69",
@@ -23497,6 +23701,7 @@
     "7099bf74adbb",
     "70aef44f4950",
     "7100774e2bda",
+    "710e80eed5d3",
     "717542c5223b",
     "717d46a7cd2d",
     "71a05f7e75ab",
@@ -23529,6 +23734,7 @@
     "73ed9bbd0f29",
     "73f7e262b61f",
     "740b52aa8b18",
+    "74532db27895",
     "747cc0634d6a",
     "7484a6bf2603",
     "74ba9297dc4c",
@@ -23607,6 +23813,7 @@
     "7c05267714dd",
     "7c4bd03dcf2a",
     "7c4e0fac6aa3",
+    "7c717d6c22de",
     "7c9a1fd08472",
     "7ca9ca8f28aa",
     "7cc503db9dc3",
@@ -23850,6 +24057,7 @@
     "946c3ce1822c",
     "9474acfffd59",
     "9480edbfc25d",
+    "94cc87a9e73d",
     "94d695a100f8",
     "95096e124b07",
     "951c4bed6893",
@@ -23876,6 +24084,7 @@
     "96dccb2b3a46",
     "96f66eb7a583",
     "970911f1317b",
+    "972619166974",
     "973f867e6bcc",
     "97486f9a83cd",
     "976d90effa17",
@@ -24003,6 +24212,7 @@
     "a322b14f3366",
     "a3551a544234",
     "a36aa07121ca",
+    "a36b2f520e4e",
     "a36fb94f7942",
     "a3775b13082d",
     "a38692693555",
@@ -24179,6 +24389,7 @@
     "b575358f67b8",
     "b59a1e212338",
     "b5a30a2a6b49",
+    "b5acf2eef591",
     "b5c22c65c16e",
     "b5cd875b581d",
     "b5d6b63aaee7",
@@ -24267,6 +24478,7 @@
     "bf1de9fab6a5",
     "bf73b2239542",
     "bf9014721606",
+    "bf93e45feabd",
     "bfa6dcb12ac3",
     "bfdb75aebbe9",
     "bff12f49c6b4",
@@ -24413,6 +24625,7 @@
     "cb48bd5c12bb",
     "cb60578f2d99",
     "cb7d6fea1b8f",
+    "cb8dbc796ccc",
     "cbb3e5e8cf14",
     "cbb7f3047a0d",
     "cbd01d301337",
@@ -24484,6 +24697,7 @@
     "d3c8fa4956b6",
     "d3ecec28971d",
     "d3ed258e4aad",
+    "d3f39db49b59",
     "d3f9b0c9a10b",
     "d4195082860d",
     "d4275c15ab5a",
@@ -24509,6 +24723,7 @@
     "d5c579bbf458",
     "d5cab85d3433",
     "d5d55f4ceb69",
+    "d60e52abf18e",
     "d621d56197ef",
     "d6297f692d1f",
     "d62e36610ce0",

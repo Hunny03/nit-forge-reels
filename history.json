@@ -1,9 +1,34 @@
 {
   "cycle": 62,
-  "total": 3933,
+  "total": 3958,
   "done": [
     "r036",
-    "c055"
+    "c055",
+    "eng_tense_cond_trick",
+    "m025",
+    "m009",
+    "r038",
+    "c058",
+    "eng_prepo_idiom_trick",
+    "m004",
+    "m005",
+    "r039",
+    "c050",
+    "eng_voice_narration_trick",
+    "m018",
+    "m002",
+    "r048",
+    "c054",
+    "eng_sva_trick",
+    "m003",
+    "m014",
+    "r040",
+    "c057",
+    "m011",
+    "m010",
+    "m030",
+    "r045",
+    "c056"
   ],
   "titles": [
     {
@@ -23576,11 +23601,186 @@
       "title": "NIMCET Computer: OSI Layers & Protocols Blitz",
       "topic": "Networking basics",
       "cycle": 62
+    },
+    {
+      "id": "eng_tense_cond_trick",
+      "title": "NIMCET English: Conditionals Pair Match Blitz!",
+      "topic": "Conditional Sentences Shortcut",
+      "cycle": 62
+    },
+    {
+      "id": "m025",
+      "title": "NIMCET Calculus: Tangent & Extrema Blitz!",
+      "topic": "Applications of derivatives",
+      "cycle": 62
+    },
+    {
+      "id": "m009",
+      "title": "NIMCET P&C: Circular & Repeated Arrangements Blitz!",
+      "topic": "Circular and repeated arrangements",
+      "cycle": 62
+    },
+    {
+      "id": "r038",
+      "title": "NIMCET Speed, Distance & Time: Relative Speed Blitz!",
+      "topic": "Speed, distance and time",
+      "cycle": 62
+    },
+    {
+      "id": "c058",
+      "title": "NIMCET Pointers & Arrays Blitz!",
+      "topic": "Programming concepts in C",
+      "cycle": 62
+    },
+    {
+      "id": "eng_prepo_idiom_trick",
+      "title": "NIMCET English: Fixed Prepositions Blitz!",
+      "topic": "Fixed Prepositions & High-Freq Traps",
+      "cycle": 62
+    },
+    {
+      "id": "m004",
+      "title": "NIMCET Quadratics: Roots & Discriminant Blitz!",
+      "topic": "Quadratic equations",
+      "cycle": 62
+    },
+    {
+      "id": "m005",
+      "title": "NIMCET Quadratics: Wavy Curve Blitz!",
+      "topic": "Inequalities",
+      "cycle": 62
+    },
+    {
+      "id": "r039",
+      "title": "NIMCET Mixtures & Divisibility Blitz",
+      "topic": "Mixtures and number system",
+      "cycle": 62
+    },
+    {
+      "id": "c050",
+      "title": "NIMCET Computer: Base Conversion Blitz!",
+      "topic": "Number systems and binary",
+      "cycle": 62
+    },
+    {
+      "id": "eng_voice_narration_trick",
+      "title": "NIMCET English: Narration & Voice Backshift Blitz!",
+      "topic": "Tense-Backshift & Modal Trick",
+      "cycle": 62
+    },
+    {
+      "id": "m018",
+      "title": "NIMCET Coordinate: Straight Lines Blitz!",
+      "topic": "Straight lines",
+      "cycle": 62
+    },
+    {
+      "id": "m002",
+      "title": "NIMCET Relations: Mapping & Counting Blitz!",
+      "topic": "Relations and functions",
+      "cycle": 62
+    },
+    {
+      "id": "r048",
+      "title": "NIMCET DI: Table Reading & Approximation Blitz!",
+      "topic": "Data interpretation",
+      "cycle": 62
+    },
+    {
+      "id": "c054",
+      "title": "NIMCET OS: Process vs Thread Blitz",
+      "topic": "Operating system basics",
+      "cycle": 62
+    },
+    {
+      "id": "eng_sva_trick",
+      "title": "NIMCET English: Subject-Verb Agreement Blitz!",
+      "topic": "Subject-Verb Agreement Traps",
+      "cycle": 62
+    },
+    {
+      "id": "m003",
+      "title": "NIMCET Complex Numbers: 4-in-1 Master Blitz!",
+      "topic": "Complex numbers",
+      "cycle": 62
+    },
+    {
+      "id": "m014",
+      "title": "NIMCET Trig: Master General Solutions Fast!",
+      "topic": "Trig equations",
+      "cycle": 62
+    },
+    {
+      "id": "r040",
+      "title": "NIMCET Number Series: Difference Ratio Blitz!",
+      "topic": "Number series",
+      "cycle": 62
+    },
+    {
+      "id": "c057",
+      "title": "NIMCET SQL: JOIN & GROUP BY Blitz!",
+      "topic": "SQL",
+      "cycle": 62
+    },
+    {
+      "id": "m011",
+      "title": "NIMCET Matrices: Transpose, Adjoint & Inverse Blitz!",
+      "topic": "Matrices basics",
+      "cycle": 62
+    },
+    {
+      "id": "m010",
+      "title": "NIMCET Binomial Theorem: General & Middle Term Blitz!",
+      "topic": "Binomial expansion",
+      "cycle": 62
+    },
+    {
+      "id": "m030",
+      "title": "NIMCET Vectors: Triple Product Magic Blitz!",
+      "topic": "Vectors",
+      "cycle": 62
+    },
+    {
+      "id": "r045",
+      "title": "NIMCET Reasoning: Seating Arrangement Master Blitz!",
+      "topic": "Seating arrangement",
+      "cycle": 62
+    },
+    {
+      "id": "c056",
+      "title": "NIMCET DBMS: Keys & Normalization Blitz!",
+      "topic": "DBMS basics",
+      "cycle": 62
     }
   ],
   "used_topics": [
+    "computer|dbms|dbms basics",
+    "computer|dbms|sql",
     "computer|networking|networking basics",
-    "reasoning|quant aptitude|profit, loss, si and ci"
+    "computer|number systems|number systems and binary",
+    "computer|operating system|operating system basics",
+    "computer|programming|programming concepts in c",
+    "english|active-passive & narration|tense-backshift & modal trick",
+    "english|grammar & error spotting|subject-verb agreement traps",
+    "english|tenses & conditionals|conditional sentences shortcut",
+    "english|vocabulary & usage|fixed prepositions & high-freq traps",
+    "maths|binomial theorem|binomial expansion",
+    "maths|complex numbers & quadratics|complex numbers",
+    "maths|complex numbers & quadratics|inequalities",
+    "maths|complex numbers & quadratics|quadratic equations",
+    "maths|differentiation|applications of derivatives",
+    "maths|matrices & determinants|matrices basics",
+    "maths|permutations & combinations|circular and repeated arrangements",
+    "maths|sets, relations & functions|relations and functions",
+    "maths|straight lines|straight lines",
+    "maths|trigonometry|trig equations",
+    "maths|vectors|vectors",
+    "reasoning|data interpretation|data interpretation",
+    "reasoning|logical reasoning|number series",
+    "reasoning|logical reasoning|seating arrangement",
+    "reasoning|quant aptitude|mixtures and number system",
+    "reasoning|quant aptitude|profit, loss, si and ci",
+    "reasoning|quant aptitude|speed, distance and time"
   ],
   "used_sigs": [
     "001623e8fb5b",
@@ -23741,6 +23941,7 @@
     "0eb152f75366",
     "0eb84a1b1d8a",
     "0ed45ede37be",
+    "0ee1dc9872cc",
     "0ee354337fde",
     "0ee5412fd971",
     "0ee6fadc3925",
@@ -24312,6 +24513,7 @@
     "3f92c78b55ce",
     "3f93a504d81a",
     "3f9b1ac2ef35",
+    "3fc98f192eee",
     "3fceb3a17cdf",
     "3fe8daf15aa2",
     "3fef7f455cff",
@@ -24388,6 +24590,7 @@
     "45f3627b7ee3",
     "45fea86569c6",
     "460c400c144f",
+    "4681183b8e7f",
     "468e2fcbc892",
     "468ed123891e",
     "46b991b455b2",
@@ -24410,6 +24613,7 @@
     "4890080cab55",
     "48bf0b1b6efd",
     "48c114dcb836",
+    "48f6dde274aa",
     "48f7d909c79a",
     "4900828a4ed1",
     "4900935123cc",
@@ -24524,6 +24728,7 @@
     "52ae6031bf37",
     "52e8845387ad",
     "52e97b1c9e91",
+    "530f72a40492",
     "532956e6b608",
     "532c1f0c544f",
     "533cf3b42152",
@@ -24806,6 +25011,7 @@
     "6cb5d1d6b611",
     "6cb925904a20",
     "6ccd2cb202e9",
+    "6cfe1a9ed8c0",
     "6d3c585af922",
     "6d4369454e35",
     "6d4eb8bd2ebd",
@@ -24843,6 +25049,7 @@
     "70aef44f4950",
     "7100774e2bda",
     "710e80eed5d3",
+    "7140d6dbc882",
     "717542c5223b",
     "717d46a7cd2d",
     "71a05f7e75ab",
@@ -25112,6 +25319,7 @@
     "8ae3b026cace",
     "8b0f136c6d2f",
     "8b2c55414a71",
+    "8b3b33cec0d6",
     "8b4412eaffd9",
     "8b719bb22795",
     "8ba69e25809a",
@@ -25171,6 +25379,7 @@
     "907b088ea7ea",
     "907b93976fa0",
     "90824f452f34",
+    "90c9ff8c8110",
     "90cb3542d148",
     "90f6cd49296f",
     "9100d332bee8",
@@ -25587,6 +25796,7 @@
     "b873e12de106",
     "b8ac617c5ab6",
     "b8b4d91998c7",
+    "b8bb37d016d2",
     "b8eaedfa0414",
     "b8f7b08d0694",
     "b8fd297cd601",
@@ -25595,6 +25805,7 @@
     "b93157479d9f",
     "b93c1dae1c3e",
     "b986d738e311",
+    "b99a480caf8e",
     "b9b29b6b42c7",
     "b9ec9a724b5f",
     "ba0de7b8361f",
@@ -25644,6 +25855,7 @@
     "be9534485b3b",
     "bebd616dabee",
     "becb59582f2c",
+    "bf09043cd3ee",
     "bf0b9384bd6b",
     "bf0ea5b06b75",
     "bf1de9fab6a5",
@@ -25964,6 +26176,7 @@
     "db614d6e26dd",
     "db64e54a1ebd",
     "db6d4586d70b",
+    "db722be1e655",
     "db73649d2ffc",
     "db8886b6d18d",
     "db92238cb763",
@@ -26177,6 +26390,7 @@
     "edf687d5fa30",
     "edf9b7402b2f",
     "edfb84bba386",
+    "ee303ad64a55",
     "ee574cc3b8f4",
     "ee764f1cf546",
     "ee8202a3c20c",
@@ -26212,6 +26426,7 @@
     "f138c98dc131",
     "f153a6997145",
     "f17f2a0e7b15",
+    "f19d1d3339d8",
     "f1ab7c432713",
     "f1c0dc7cc316",
     "f1d31164da3a",

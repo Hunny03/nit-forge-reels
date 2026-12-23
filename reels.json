@@ -1,5 +1,130 @@
 [
   {
+    "title": "NIMCET Boolean Algebra De Morgan Blitz",
+    "topic": "Computer • Boolean Algebra",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3908_computer.mp4"
+  },
+  {
+    "title": "NIMCET Speed: Average Speed & Relative Trick Blitz!",
+    "topic": "Reasoning • Quant Aptitude",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3907_reasoning.mp4"
+  },
+  {
+    "title": "NIMCET Trigonometry: Triangle Rules Blitz!",
+    "topic": "Maths • Trigonometry",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3906_maths.mp4"
+  },
+  {
+    "title": "NIMCET Quadratics: Roots & Discriminant Blitz!",
+    "topic": "Maths • Complex Numbers & Quadratics",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3905_maths.mp4"
+  },
+  {
+    "title": "NIMCET Limits & L'Hopital Blitz!",
+    "topic": "Maths • Limits & Continuity",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3904_maths.mp4"
+  },
+  {
+    "title": "NIMCET SQL: JOIN & GROUP BY Blitz",
+    "topic": "Computer • DBMS",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3903_computer.mp4"
+  },
+  {
+    "title": "NIMCET Reasoning: Number Series Pattern Blitz!",
+    "topic": "Reasoning • Logical Reasoning",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3902_reasoning.mp4"
+  },
+  {
+    "title": "NIMCET Calculus: Chain Rule & Standard Derivatives Blitz!",
+    "topic": "Maths • Differentiation",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3901_maths.mp4"
+  },
+  {
+    "title": "NIMCET Matrices: Inverse & Adjoint Blitz!",
+    "topic": "Maths • Matrices & Determinants",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3900_maths.mp4"
+  },
+  {
+    "title": "NIMCET P&C: Circular & Repeated Blitz!",
+    "topic": "Maths • Permutations & Combinations",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3899_maths.mp4"
+  },
+  {
+    "title": "NIMCET Computer: OSI Layer & Protocol Blitz!",
+    "topic": "Computer • Networking",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3898_computer.mp4"
+  },
+  {
+    "title": "NIMCET Reasoning: Blood Relations Family Tree Blitz!",
+    "topic": "Reasoning • Logical Reasoning",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3897_reasoning.mp4"
+  },
+  {
+    "title": "NIMCET Heights & Distances: The Tan Trick Blitz!",
+    "topic": "Maths • Heights & Distances",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3896_maths.mp4"
+  },
+  {
+    "title": "NIMCET Functions: Counting & One-One Speed Trick!",
+    "topic": "Maths • Sets, Relations & Functions",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3895_maths.mp4"
+  },
+  {
+    "title": "NIMCET Integration: ILATE & Speed Trick!",
+    "topic": "Maths • Integration",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3894_maths.mp4"
+  },
+  {
+    "title": "NIMCET C: Pointers & Arrays Trap Blitz!",
+    "topic": "Computer • Programming",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3893_computer.mp4"
+  },
+  {
+    "title": "NIMCET Reasoning: Seating Setup Blitz!",
+    "topic": "Reasoning • Logical Reasoning",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3892_reasoning.mp4"
+  },
+  {
+    "title": "NIMCET Complex: Wavy Curve Inequality Blitz!",
+    "topic": "Maths • Complex Numbers & Quadratics",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3891_maths.mp4"
+  },
+  {
+    "title": "NIMCET Circles: Tangent Condition & Radius Trick!",
+    "topic": "Maths • Circles",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3890_maths.mp4"
+  },
+  {
+    "title": "NIMCET Calculus: Sharp Corner Trick!",
+    "topic": "Maths • Limits & Continuity",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3889_maths.mp4"
+  },
+  {
+    "title": "NIMCET OS: Process, Threads & Scheduling Blitz!",
+    "topic": "Computer • Operating System",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3888_computer.mp4"
+  },
+  {
+    "title": "NIMCET Logic: Class Venn Diagram Trick!",
+    "topic": "Reasoning • Logical Reasoning",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3887_reasoning.mp4"
+  },
+  {
+    "title": "NIMCET Bayes Theorem: 10-Sec Tree Trick!",
+    "topic": "Maths • Probability & Statistics",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3886_maths.mp4"
+  },
+  {
+    "title": "NIMCET AOD: Maxima & Minima Speed Test!",
+    "topic": "Maths • Differentiation",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3885_maths.mp4"
+  },
+  {
+    "title": "NIMCET English: Fixed Preposition Blitz!",
+    "topic": "English • Vocabulary & Usage",
+    "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3884_english.mp4"
+  },
+  {
     "title": "NIMCET Computer: CPU & Cache Memory Speed Blitz!",
     "topic": "Computer • Computer Organization",
     "url": "https://raw.githubusercontent.com/Hunny03/nit-forge-reels/main/videos/reel_3883_computer.mp4"

@@ -1,61 +1,22 @@
 {
-  "cycle": 69,
-  "total": 4433,
+  "cycle": 70,
+  "total": 4458,
   "done": [
-    "m028",
-    "m025",
-    "r036",
-    "c054",
     "eng_prepo_idiom_trick",
-    "m001",
-    "m016",
-    "r040",
-    "c058",
-    "eng_voice_narration_trick",
-    "m011",
-    "m014",
-    "r047",
-    "c050",
-    "eng_tense_cond_trick",
-    "m033",
-    "m027",
-    "r041",
-    "c057",
-    "eng_sva_trick",
-    "m007",
-    "m002",
-    "r037",
-    "c060",
-    "m006",
-    "m019",
-    "m010",
-    "r045",
-    "c055",
-    "c056",
-    "m034",
-    "m020",
-    "r038",
-    "c051",
-    "m008",
-    "m012",
-    "m026",
-    "r035",
-    "c053",
-    "r043",
-    "m009",
+    "m025",
     "m024",
+    "r041",
+    "c053",
+    "eng_voice_narration_trick",
+    "m002",
+    "m019",
     "r049",
     "c052",
-    "m013",
-    "m017",
-    "m030",
-    "r042",
-    "c059",
-    "m015",
-    "m032",
-    "m005",
-    "r048",
-    "r046"
+    "eng_tense_cond_trick",
+    "m016",
+    "m022",
+    "r046",
+    "c054"
   ],
   "titles": [
     {
@@ -26628,63 +26589,174 @@
       "title": "NIMCET Reasoning: The Matrix Puzzle Blitz!",
       "topic": "Puzzles",
       "cycle": 69
+    },
+    {
+      "id": "m021",
+      "title": "NIMCET Conics: Ellipse vs Hyperbola Blitz!",
+      "topic": "Ellipse and hyperbola",
+      "cycle": 69
+    },
+    {
+      "id": "m022",
+      "title": "NIMCET Limits: Standard Formulas & L'Hopital Blitz!",
+      "topic": "Limits",
+      "cycle": 69
+    },
+    {
+      "id": "m004",
+      "title": "NIMCET Quadratics: Roots & Discriminant Blitz!",
+      "topic": "Quadratic equations",
+      "cycle": 69
+    },
+    {
+      "id": "r039",
+      "title": "NIMCET Mixtures & Divisibility Blitz!",
+      "topic": "Mixtures and number system",
+      "cycle": 69
+    },
+    {
+      "id": "m029",
+      "title": "NIMCET Diff Equations: Separation & IF Blitz!",
+      "topic": "Differential equations",
+      "cycle": 69
+    },
+    {
+      "id": "m031",
+      "title": "NIMCET 3D Geometry: Distance & Angle Blitz!",
+      "topic": "Three dimensional geometry",
+      "cycle": 69
+    },
+    {
+      "id": "m023",
+      "title": "NIMCET Limits: Continuity vs Differentiability Blitz!",
+      "topic": "Continuity and differentiability",
+      "cycle": 69
+    },
+    {
+      "id": "m003",
+      "title": "NIMCET Complex Numbers: Polar & De Moivre Blitz!",
+      "topic": "Complex numbers",
+      "cycle": 69
+    },
+    {
+      "id": "r044",
+      "title": "NIMCET Reasoning: Syllogism Venn Diagram Blitz!",
+      "topic": "Syllogisms",
+      "cycle": 69
+    },
+    {
+      "id": "m018",
+      "title": "NIMCET Straight Lines: Slope & Distance Blitz!",
+      "topic": "Straight lines",
+      "cycle": 69
+    },
+    {
+      "id": "eng_prepo_idiom_trick",
+      "title": "NIMCET English: Fixed Prepositions Blitz",
+      "topic": "Fixed Prepositions & High-Freq Traps",
+      "cycle": 70
+    },
+    {
+      "id": "m025",
+      "title": "NIMCET AOD: Tangents & Maxima Blitz!",
+      "topic": "Applications of derivatives",
+      "cycle": 70
+    },
+    {
+      "id": "m024",
+      "title": "NIMCET Differentiation: Chain Rule & Standard Formulas Blitz",
+      "topic": "Differentiation rules",
+      "cycle": 70
+    },
+    {
+      "id": "r041",
+      "title": "NIMCET Reasoning: Letter Shift & Opposites Blitz!",
+      "topic": "Coding-decoding",
+      "cycle": 70
+    },
+    {
+      "id": "c053",
+      "title": "NIMCET Computer: CPU & Cache Memory Blitz!",
+      "topic": "Computer organization",
+      "cycle": 70
+    },
+    {
+      "id": "eng_voice_narration_trick",
+      "title": "NIMCET English: Narration Tense-Backshift Blitz!",
+      "topic": "Tense-Backshift & Modal Trick",
+      "cycle": 70
+    },
+    {
+      "id": "m002",
+      "title": "NIMCET Functions: Mapping & Counting Blitz!",
+      "topic": "Relations and functions",
+      "cycle": 70
+    },
+    {
+      "id": "m019",
+      "title": "NIMCET Circles: Centre, Radius & Tangents Blitz!",
+      "topic": "Circles",
+      "cycle": 70
+    },
+    {
+      "id": "r049",
+      "title": "NIMCET DI: Data Sufficiency & Deduction Blitz!",
+      "topic": "Data sufficiency and deduction",
+      "cycle": 70
+    },
+    {
+      "id": "c052",
+      "title": "NIMCET Computer: Logic Gates & Universal Gates Blitz!",
+      "topic": "Logic gates",
+      "cycle": 70
+    },
+    {
+      "id": "eng_tense_cond_trick",
+      "title": "NIMCET English: Conditional Sentences Mastery Blitz!",
+      "topic": "Conditional Sentences Shortcut",
+      "cycle": 70
+    },
+    {
+      "id": "m016",
+      "title": "NIMCET Inverse Trig: Principal Ranges & Identities Blitz!",
+      "topic": "Inverse trig functions",
+      "cycle": 70
+    },
+    {
+      "id": "m022",
+      "title": "NIMCET Limits: Standard Formulas & L'Hopital Rule Blitz!",
+      "topic": "Limits",
+      "cycle": 70
+    },
+    {
+      "id": "r046",
+      "title": "NIMCET Reasoning: Seating Puzzle Grid Blitz!",
+      "topic": "Puzzles",
+      "cycle": 70
+    },
+    {
+      "id": "c054",
+      "title": "NIMCET OS: Process vs Thread & Scheduling Blitz!",
+      "topic": "Operating system basics",
+      "cycle": 70
     }
   ],
   "used_topics": [
-    "computer|boolean algebra|boolean algebra",
     "computer|boolean algebra|logic gates",
     "computer|computer organization|computer organization",
-    "computer|data structures|data structures basics",
-    "computer|dbms|dbms basics",
-    "computer|dbms|sql",
-    "computer|ms office & internet|ms office, internet and software",
-    "computer|networking|networking basics",
-    "computer|number systems|number systems and binary",
     "computer|operating system|operating system basics",
-    "computer|programming|programming concepts in c",
     "english|active-passive & narration|tense-backshift & modal trick",
-    "english|grammar & error spotting|subject-verb agreement traps",
     "english|tenses & conditionals|conditional sentences shortcut",
     "english|vocabulary & usage|fixed prepositions & high-freq traps",
-    "maths|area & differential equations|area under curves",
-    "maths|binomial theorem|binomial expansion",
     "maths|circles|circles",
-    "maths|complex numbers & quadratics|inequalities",
-    "maths|conic sections|parabola",
     "maths|differentiation|applications of derivatives",
     "maths|differentiation|differentiation rules",
-    "maths|heights & distances|heights and distances",
-    "maths|integration|definite integration",
-    "maths|integration|indefinite integration",
     "maths|inverse trigonometry|inverse trig functions",
-    "maths|mathematical reasoning|mathematical reasoning",
-    "maths|matrices & determinants|determinants",
-    "maths|matrices & determinants|matrices basics",
-    "maths|permutations & combinations|circular and repeated arrangements",
-    "maths|permutations & combinations|permutations and combinations",
-    "maths|probability & statistics|probability",
-    "maths|probability & statistics|statistics",
-    "maths|sequences & series|am-gm-hm",
-    "maths|sequences & series|ap and gp",
+    "maths|limits & continuity|limits",
     "maths|sets, relations & functions|relations and functions",
-    "maths|sets, relations & functions|sets and venn counting",
-    "maths|trigonometry|triangle rules",
-    "maths|trigonometry|trig equations",
-    "maths|trigonometry|trig identities",
-    "maths|vectors|vectors",
-    "reasoning|data interpretation|data interpretation",
     "reasoning|data interpretation|data sufficiency and deduction",
-    "reasoning|logical reasoning|blood relations",
     "reasoning|logical reasoning|coding-decoding",
-    "reasoning|logical reasoning|directions",
-    "reasoning|logical reasoning|number series",
-    "reasoning|logical reasoning|puzzles",
-    "reasoning|logical reasoning|seating arrangement",
-    "reasoning|logical reasoning|venn diagrams",
-    "reasoning|quant aptitude|percentage, ratio and averages",
-    "reasoning|quant aptitude|profit, loss, si and ci",
-    "reasoning|quant aptitude|speed, distance and time",
-    "reasoning|quant aptitude|time and work"
+    "reasoning|logical reasoning|puzzles"
   ],
   "used_sigs": [
     "001623e8fb5b",
@@ -27137,6 +27209,7 @@
     "26e052435a19",
     "276021022171",
     "27771d046c7c",
+    "27790400fec2",
     "2784c872c334",
     "2788ba149404",
     "27972231ec7b",
@@ -27289,6 +27362,7 @@
     "31d5cbbbea9c",
     "31dccc7b5e05",
     "31e765abba3a",
+    "31e90e6c90db",
     "31ea3ef22790",
     "31fd00afb922",
     "31fd6a996c0d",
@@ -27650,6 +27724,7 @@
     "4d8c7d9c150e",
     "4d92d324fd61",
     "4dbde319821c",
+    "4dd017a9d5bd",
     "4deca1db5cce",
     "4df11cdb8bc6",
     "4e1ac55bbbcf",
@@ -27765,6 +27840,7 @@
     "56a290463a2c",
     "56ce3a872302",
     "56d1cef5e9ae",
+    "56f6ade039a3",
     "56f7dff92e37",
     "5700d1592dbe",
     "57144527e157",
@@ -28239,6 +28315,7 @@
     "80da77f56552",
     "80dfdaa70a8a",
     "80faeeb52be8",
+    "81585c5bd976",
     "8167d0737395",
     "817042e8361f",
     "81bd658abbc6",
@@ -28332,6 +28409,7 @@
     "8994e0c53a5c",
     "89a398f4fb49",
     "89b9809560de",
+    "89c02f2e859e",
     "89c48129d93f",
     "89d0d5fa3bd5",
     "89d3cdb5cda8",
@@ -28698,6 +28776,7 @@
     "a869bd5c0376",
     "a8a3acf47141",
     "a8a58b02ff80",
+    "a8c9ec3b82a4",
     "a8df22314d39",
     "a908b243150e",
     "a93e4e2c9515",
@@ -29122,6 +29201,7 @@
     "cb7d6fea1b8f",
     "cb7ff33f7985",
     "cb8dbc796ccc",
+    "cba867500812",
     "cbb3e5e8cf14",
     "cbb7f3047a0d",
     "cbd01d301337",
@@ -29549,6 +29629,7 @@
     "ef3ab25884e3",
     "ef3c25d65875",
     "ef4c3a310728",
+    "ef6d2e6af89e",
     "ef7644b16dac",
     "ef7c84b1d99c",
     "efa3c6e1aed5",
@@ -29706,6 +29787,7 @@
     "fb4c35329cc6",
     "fb5fe99751b1",
     "fb6f73e794cf",
+    "fb70d70fc6bb",
     "fba8c1f0cb05",
     "fc25ecc3d7a3",
     "fc40c44e0af1",

@@ -1,8 +1,33 @@
 {
   "cycle": 71,
-  "total": 4508,
+  "total": 4533,
   "done": [
-    "c058"
+    "c058",
+    "eng_sva_trick",
+    "m022",
+    "m024",
+    "r046",
+    "c052",
+    "eng_voice_narration_trick",
+    "m003",
+    "m023",
+    "r043",
+    "c060",
+    "eng_tense_cond_trick",
+    "m021",
+    "m031",
+    "r047",
+    "c053",
+    "eng_prepo_idiom_trick",
+    "m018",
+    "m019",
+    "r037",
+    "c057",
+    "m015",
+    "m006",
+    "m028",
+    "r049",
+    "c054"
   ],
   "titles": [
     {
@@ -27025,10 +27050,185 @@
       "title": "NIMCET C: Pointers & Array Traps Blitz!",
       "topic": "Programming concepts in C",
       "cycle": 71
+    },
+    {
+      "id": "eng_sva_trick",
+      "title": "NIMCET English: Subject Verb Agreement Traps Blitz!",
+      "topic": "Subject-Verb Agreement Traps",
+      "cycle": 71
+    },
+    {
+      "id": "m022",
+      "title": "NIMCET Limits: L'Hopital & Standard Tricks!",
+      "topic": "Limits",
+      "cycle": 71
+    },
+    {
+      "id": "m024",
+      "title": "NIMCET Calculus: Chain Rule Blitz!",
+      "topic": "Differentiation rules",
+      "cycle": 71
+    },
+    {
+      "id": "r046",
+      "title": "NIMCET Reasoning: Puzzle Grid Method Blitz!",
+      "topic": "Puzzles",
+      "cycle": 71
+    },
+    {
+      "id": "c052",
+      "title": "NIMCET Computer: Logic Gates & Universal Blitz!",
+      "topic": "Logic gates",
+      "cycle": 71
+    },
+    {
+      "id": "eng_voice_narration_trick",
+      "title": "NIMCET English: Narration & Voice Blitz!",
+      "topic": "Tense-Backshift & Modal Trick",
+      "cycle": 71
+    },
+    {
+      "id": "m003",
+      "title": "NIMCET Complex: Polar & De Moivre Blitz!",
+      "topic": "Complex numbers",
+      "cycle": 71
+    },
+    {
+      "id": "m023",
+      "title": "NIMCET Limits: Modulus Continuity & Diff Shortcut!",
+      "topic": "Continuity and differentiability",
+      "cycle": 71
+    },
+    {
+      "id": "r043",
+      "title": "NIMCET Reasoning: Compass & Pythagoras Blitz!",
+      "topic": "Directions",
+      "cycle": 71
+    },
+    {
+      "id": "c060",
+      "title": "NIMCET Computer: MS Office & Web Blitz!",
+      "topic": "MS Office, internet and software",
+      "cycle": 71
+    },
+    {
+      "id": "eng_tense_cond_trick",
+      "title": "NIMCET English: Conditional Sentences Blitz!",
+      "topic": "Conditional Sentences Shortcut",
+      "cycle": 71
+    },
+    {
+      "id": "m021",
+      "title": "Ellipse vs Hyperbola Duel Blitz!",
+      "topic": "Ellipse and hyperbola",
+      "cycle": 71
+    },
+    {
+      "id": "m031",
+      "title": "NIMCET 3D Geometry: Distance & Angle Blitz!",
+      "topic": "Three dimensional geometry",
+      "cycle": 71
+    },
+    {
+      "id": "r047",
+      "title": "NIMCET Reasoning: Venn Diagram Region Trick Blitz!",
+      "topic": "Venn diagrams",
+      "cycle": 71
+    },
+    {
+      "id": "c053",
+      "title": "NIMCET Computer: Memory & Cache Blitz!",
+      "topic": "Computer organization",
+      "cycle": 71
+    },
+    {
+      "id": "eng_prepo_idiom_trick",
+      "title": "NIMCET English: Fixed Prepositions & Traps Blitz!",
+      "topic": "Fixed Prepositions & High-Freq Traps",
+      "cycle": 71
+    },
+    {
+      "id": "m018",
+      "title": "NIMCET Straight Lines: Slope & Distance Blitz!",
+      "topic": "Straight lines",
+      "cycle": 71
+    },
+    {
+      "id": "m019",
+      "title": "NIMCET Circles: Centre, Radius & Tangency Blitz!",
+      "topic": "Circles",
+      "cycle": 71
+    },
+    {
+      "id": "r037",
+      "title": "NIMCET Time & Work: LCM Blitz!",
+      "topic": "Time and work",
+      "cycle": 71
+    },
+    {
+      "id": "c057",
+      "title": "NIMCET SQL: GROUP BY & JOIN Blitz!",
+      "topic": "SQL",
+      "cycle": 71
+    },
+    {
+      "id": "m015",
+      "title": "NIMCET Trig: Triangle Rules Blitz!",
+      "topic": "Triangle rules",
+      "cycle": 71
+    },
+    {
+      "id": "m006",
+      "title": "NIMCET Sequences: AP vs GP Speed Trick!",
+      "topic": "AP and GP",
+      "cycle": 71
+    },
+    {
+      "id": "m028",
+      "title": "NIMCET Calculus: Area Between Curves Blitz!",
+      "topic": "Area under curves",
+      "cycle": 71
+    },
+    {
+      "id": "r049",
+      "title": "NIMCET Data Sufficiency Code Blitz!",
+      "topic": "Data sufficiency and deduction",
+      "cycle": 71
+    },
+    {
+      "id": "c054",
+      "title": "NIMCET OS: Process vs Thread Speed Blitz!",
+      "topic": "Operating system basics",
+      "cycle": 71
     }
   ],
   "used_topics": [
-    "computer|programming|programming concepts in c"
+    "computer|boolean algebra|logic gates",
+    "computer|computer organization|computer organization",
+    "computer|dbms|sql",
+    "computer|ms office & internet|ms office, internet and software",
+    "computer|operating system|operating system basics",
+    "computer|programming|programming concepts in c",
+    "english|active-passive & narration|tense-backshift & modal trick",
+    "english|grammar & error spotting|subject-verb agreement traps",
+    "english|tenses & conditionals|conditional sentences shortcut",
+    "english|vocabulary & usage|fixed prepositions & high-freq traps",
+    "maths|3d geometry|three dimensional geometry",
+    "maths|area & differential equations|area under curves",
+    "maths|circles|circles",
+    "maths|complex numbers & quadratics|complex numbers",
+    "maths|conic sections|ellipse and hyperbola",
+    "maths|differentiation|differentiation rules",
+    "maths|limits & continuity|continuity and differentiability",
+    "maths|limits & continuity|limits",
+    "maths|sequences & series|ap and gp",
+    "maths|straight lines|straight lines",
+    "maths|trigonometry|triangle rules",
+    "reasoning|data interpretation|data sufficiency and deduction",
+    "reasoning|logical reasoning|directions",
+    "reasoning|logical reasoning|puzzles",
+    "reasoning|logical reasoning|venn diagrams",
+    "reasoning|quant aptitude|time and work"
   ],
   "used_sigs": [
     "001623e8fb5b",
@@ -27307,6 +27507,7 @@
     "17a7b2e61e15",
     "17c83159511d",
     "18317b9cc687",
+    "1839a039cf13",
     "1857e2c968b3",
     "18643cf57825",
     "186a941e9491",
@@ -27829,6 +28030,7 @@
     "3fef7f455cff",
     "3ff03d66a717",
     "3ff5b74af4fa",
+    "3ffb6c115389",
     "400758e9b650",
     "402a57ec2de9",
     "40438414c5a8",
@@ -27943,6 +28145,7 @@
     "49137f0bc599",
     "491ed91c7008",
     "492a5ccc4156",
+    "49347a5b1fe4",
     "494159186993",
     "4974cc59bef9",
     "498429709733",
@@ -28007,6 +28210,7 @@
     "4df11cdb8bc6",
     "4e1ac55bbbcf",
     "4e2a71edffb0",
+    "4e2d4cd3c35e",
     "4e3314cfb95d",
     "4e50c4bb1724",
     "4e592f27daba",
@@ -28031,6 +28235,7 @@
     "506f78d92f43",
     "509cf9f4e45d",
     "50ae59ad3466",
+    "50b689779592",
     "50c9e33430fc",
     "50f0bf9f2e80",
     "513162d8d54f",
@@ -28332,6 +28537,7 @@
     "69a2edc73dc0",
     "69a345f02abe",
     "69a9dacc21ca",
+    "69bcd6c50420",
     "69bf1d2fc4ca",
     "69c0ac529918",
     "69cb4e3c11ea",
@@ -28351,6 +28557,7 @@
     "6b04afa749f3",
     "6b122301e551",
     "6b2592b6757a",
+    "6b264ba69ac3",
     "6b6c10587ace",
     "6b8754a7420b",
     "6b88a3448001",
@@ -28579,6 +28786,7 @@
     "7f02086c1d6a",
     "7f1bfb1c28b7",
     "7f2557e24b36",
+    "7f369ac0571e",
     "7f3f887f8b4c",
     "7f49c6f29864",
     "7fc3ea065897",
@@ -28672,6 +28880,7 @@
     "881553bae241",
     "88172e5f43a1",
     "8821b7eca2f2",
+    "882a852ca74b",
     "882eca20c9a1",
     "883c4d9cb527",
     "887d0c6a877a",
@@ -28691,6 +28900,7 @@
     "8934c19b6f34",
     "89488e0b8256",
     "895203f58d89",
+    "89699b289265",
     "898f1b27d16d",
     "8994e0c53a5c",
     "89a398f4fb49",
@@ -29336,6 +29546,7 @@
     "c045e2fb88b3",
     "c059c436891b",
     "c05b04d51bda",
+    "c08ed82fcb0a",
     "c0963683dad8",
     "c098b406f2c7",
     "c0bfe5011e8c",
@@ -29735,6 +29946,7 @@
     "df6e42bb4afd",
     "df72bf1c61b6",
     "df8bf5cb8e6e",
+    "df939d6c9d83",
     "dfa90714991b",
     "dfd69a6ca833",
     "dfd82dff1cc4",

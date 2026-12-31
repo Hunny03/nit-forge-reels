@@ -1,13 +1,38 @@
 {
   "cycle": 76,
-  "total": 4833,
+  "total": 4858,
   "done": [
     "c059",
     "eng_sva_trick",
     "m002",
     "m014",
     "r036",
-    "c052"
+    "c052",
+    "eng_tense_cond_trick",
+    "m004",
+    "m034",
+    "r042",
+    "c055",
+    "eng_voice_narration_trick",
+    "m012",
+    "m031",
+    "r041",
+    "c053",
+    "eng_prepo_idiom_trick",
+    "m001",
+    "m018",
+    "r048",
+    "c056",
+    "r044",
+    "m020",
+    "m003",
+    "r037",
+    "c058",
+    "r040",
+    "m011",
+    "m007",
+    "r035",
+    "c054"
   ],
   "titles": [
     {
@@ -28980,15 +29005,190 @@
       "title": "NIMCET Logic Gates & Universal Gates Blitz!",
       "topic": "Logic gates",
       "cycle": 76
+    },
+    {
+      "id": "eng_tense_cond_trick",
+      "title": "NIMCET Conditionals: The Had + V3 Blitz!",
+      "topic": "Conditional Sentences Shortcut",
+      "cycle": 76
+    },
+    {
+      "id": "m004",
+      "title": "NIMCET Quadratics: Roots & Discriminant Mastery!",
+      "topic": "Quadratic equations",
+      "cycle": 76
+    },
+    {
+      "id": "m034",
+      "title": "NIMCET Logic: Converse, Inverse & Contrapositive Blitz!",
+      "topic": "Mathematical reasoning",
+      "cycle": 76
+    },
+    {
+      "id": "r042",
+      "title": "NIMCET Blood Relations: Family Tree Symbols Blitz!",
+      "topic": "Blood relations",
+      "cycle": 76
+    },
+    {
+      "id": "c055",
+      "title": "NIMCET OSI Layers & Protocols Blitz!",
+      "topic": "Networking basics",
+      "cycle": 76
+    },
+    {
+      "id": "eng_voice_narration_trick",
+      "title": "NIMCET Narration Tense & Modal Blitz!",
+      "topic": "Tense-Backshift & Modal Trick",
+      "cycle": 76
+    },
+    {
+      "id": "m012",
+      "title": "NIMCET Determinants: Row Ops Blitz!",
+      "topic": "Determinants",
+      "cycle": 76
+    },
+    {
+      "id": "m031",
+      "title": "NIMCET 3D Geometry: Distance & Angle Blitz!",
+      "topic": "Three dimensional geometry",
+      "cycle": 76
+    },
+    {
+      "id": "r041",
+      "title": "NIMCET Coding-Decoding: Letter Shifts & Opposites Blitz!",
+      "topic": "Coding-decoding",
+      "cycle": 76
+    },
+    {
+      "id": "c053",
+      "title": "NIMCET Computer: CPU & Cache Memory Blitz!",
+      "topic": "Computer organization",
+      "cycle": 76
+    },
+    {
+      "id": "eng_prepo_idiom_trick",
+      "title": "NIMCET Fixed Prepositions & Traps Blitz!",
+      "topic": "Fixed Prepositions & High-Freq Traps",
+      "cycle": 76
+    },
+    {
+      "id": "m001",
+      "title": "NIMCET Sets: Venn Counting Blitz!",
+      "topic": "Sets and Venn counting",
+      "cycle": 76
+    },
+    {
+      "id": "m018",
+      "title": "NIMCET Straight Lines: Slope & Distance Blitz!",
+      "topic": "Straight lines",
+      "cycle": 76
+    },
+    {
+      "id": "r048",
+      "title": "NIMCET Data Interpretation: Table Reading & Approximation Bl",
+      "topic": "Data interpretation",
+      "cycle": 76
+    },
+    {
+      "id": "c056",
+      "title": "NIMCET DBMS: Keys, Normalization & ER Blitz",
+      "topic": "DBMS basics",
+      "cycle": 76
+    },
+    {
+      "id": "r044",
+      "title": "NIMCET Syllogisms: Venn Diagram Blitz!",
+      "topic": "Syllogisms",
+      "cycle": 76
+    },
+    {
+      "id": "m020",
+      "title": "NIMCET Conics: Parabola y^2 = 4ax Tricks Blitz!",
+      "topic": "Parabola",
+      "cycle": 76
+    },
+    {
+      "id": "m003",
+      "title": "NIMCET Complex Numbers: Modulus & Polar Blitz!",
+      "topic": "Complex numbers",
+      "cycle": 76
+    },
+    {
+      "id": "r037",
+      "title": "NIMCET Time & Work: LCM Method Blitz!",
+      "topic": "Time and work",
+      "cycle": 76
+    },
+    {
+      "id": "c058",
+      "title": "NIMCET Pointers & Arrays Blitz!",
+      "topic": "Programming concepts in C",
+      "cycle": 76
+    },
+    {
+      "id": "r040",
+      "title": "NIMCET Number Series: The Diff-Ratio Blitz!",
+      "topic": "Number series",
+      "cycle": 76
+    },
+    {
+      "id": "m011",
+      "title": "NIMCET Matrices: Transpose, Adjoint & Inverse Blitz!",
+      "topic": "Matrices basics",
+      "cycle": 76
+    },
+    {
+      "id": "m007",
+      "title": "NIMCET Sequences: AM-GM-HM Inequality Blitz!",
+      "topic": "AM-GM-HM",
+      "cycle": 76
+    },
+    {
+      "id": "r035",
+      "title": "NIMCET Successive Percentage Change Blitz!",
+      "topic": "Percentage, ratio and averages",
+      "cycle": 76
+    },
+    {
+      "id": "c054",
+      "title": "NIMCET OS: Process vs Thread & Scheduling Blitz!",
+      "topic": "Operating system basics",
+      "cycle": 76
     }
   ],
   "used_topics": [
     "computer|boolean algebra|logic gates",
+    "computer|computer organization|computer organization",
     "computer|data structures|data structures basics",
+    "computer|dbms|dbms basics",
+    "computer|networking|networking basics",
+    "computer|operating system|operating system basics",
+    "computer|programming|programming concepts in c",
+    "english|active-passive & narration|tense-backshift & modal trick",
     "english|grammar & error spotting|subject-verb agreement traps",
+    "english|tenses & conditionals|conditional sentences shortcut",
+    "english|vocabulary & usage|fixed prepositions & high-freq traps",
+    "maths|3d geometry|three dimensional geometry",
+    "maths|complex numbers & quadratics|complex numbers",
+    "maths|complex numbers & quadratics|quadratic equations",
+    "maths|conic sections|parabola",
+    "maths|mathematical reasoning|mathematical reasoning",
+    "maths|matrices & determinants|determinants",
+    "maths|matrices & determinants|matrices basics",
+    "maths|sequences & series|am-gm-hm",
     "maths|sets, relations & functions|relations and functions",
+    "maths|sets, relations & functions|sets and venn counting",
+    "maths|straight lines|straight lines",
     "maths|trigonometry|trig equations",
-    "reasoning|quant aptitude|profit, loss, si and ci"
+    "reasoning|data interpretation|data interpretation",
+    "reasoning|logical reasoning|blood relations",
+    "reasoning|logical reasoning|coding-decoding",
+    "reasoning|logical reasoning|number series",
+    "reasoning|logical reasoning|syllogisms",
+    "reasoning|quant aptitude|percentage, ratio and averages",
+    "reasoning|quant aptitude|profit, loss, si and ci",
+    "reasoning|quant aptitude|time and work"
   ],
   "used_sigs": [
     "001623e8fb5b",
@@ -29855,6 +30055,7 @@
     "41e428359d1b",
     "420e34f07afd",
     "42184ee1cdc7",
+    "4219673a4e20",
     "4248268438e0",
     "4259502531f8",
     "427dc020961e",
@@ -30516,6 +30717,7 @@
     "7715aa38efec",
     "771ae1ef92c1",
     "771f46013a57",
+    "773abd19d20d",
     "7752251f6746",
     "77527fb3cd28",
     "777d6d2c2edb",
@@ -30527,6 +30729,7 @@
     "77c9b588b5a8",
     "77cf7e824c5d",
     "77dcccfab3a5",
+    "780faf733606",
     "7815f321e6d7",
     "781f0106e072",
     "782fd69ccfac",
@@ -30711,6 +30914,7 @@
     "882a852ca74b",
     "882eca20c9a1",
     "883c4d9cb527",
+    "8874b27a2788",
     "887d0c6a877a",
     "8882e354ebdb",
     "889378077a3b",
@@ -30889,6 +31093,7 @@
     "9589b6757cb7",
     "95963684e195",
     "95abcbacdcb6",
+    "95c9544ec4ef",
     "95e799f94677",
     "960a26252926",
     "9646c98d4c30",
@@ -31406,6 +31611,7 @@
     "c08ed82fcb0a",
     "c0963683dad8",
     "c098b406f2c7",
+    "c0b26ed22478",
     "c0bfe5011e8c",
     "c0dd29521454",
     "c0ddeb2eb95a",
@@ -31917,6 +32123,7 @@
     "e732c13ed188",
     "e7545f81fd03",
     "e7758e58ca67",
+    "e783397c6f6f",
     "e78a18b495b4",
     "e78e8af721a2",
     "e7a75812d4df",
@@ -32113,6 +32320,7 @@
     "f69774c803cd",
     "f6a2629e0446",
     "f6b25ab0e71a",
+    "f6bd1979e6cf",
     "f6c704ea1524",
     "f6c9408c982c",
     "f6cae59ded1f",

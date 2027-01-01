@@ -1,10 +1,35 @@
 {
   "cycle": 78,
-  "total": 4958,
+  "total": 4983,
   "done": [
     "m026",
     "r041",
-    "c057"
+    "c057",
+    "eng_voice_narration_trick",
+    "m010",
+    "m001",
+    "r040",
+    "c052",
+    "eng_tense_cond_trick",
+    "m006",
+    "m019",
+    "r035",
+    "c060",
+    "eng_sva_trick",
+    "m014",
+    "m020",
+    "r039",
+    "c055",
+    "eng_prepo_idiom_trick",
+    "m009",
+    "m015",
+    "r043",
+    "c050",
+    "m027",
+    "m018",
+    "m022",
+    "r037",
+    "c054"
   ],
   "titles": [
     {
@@ -29727,12 +29752,187 @@
       "title": "NIMCET SQL: JOIN & GROUP BY Blitz!",
       "topic": "SQL",
       "cycle": 78
+    },
+    {
+      "id": "eng_voice_narration_trick",
+      "title": "NIMCET Narration & Voice: Modal Shift Blitz!",
+      "topic": "Tense-Backshift & Modal Trick",
+      "cycle": 78
+    },
+    {
+      "id": "m010",
+      "title": "NIMCET Binomial: Middle Term Blitz!",
+      "topic": "Binomial expansion",
+      "cycle": 78
+    },
+    {
+      "id": "m001",
+      "title": "NIMCET Sets & Venn Counting Blitz!",
+      "topic": "Sets and Venn counting",
+      "cycle": 78
+    },
+    {
+      "id": "r040",
+      "title": "NIMCET Number Series: The Two-Tier Jump Blitz!",
+      "topic": "Number series",
+      "cycle": 78
+    },
+    {
+      "id": "c052",
+      "title": "NIMCET Logic Gates & Universal Blitz!",
+      "topic": "Logic gates",
+      "cycle": 78
+    },
+    {
+      "id": "eng_tense_cond_trick",
+      "title": "NIMCET English: Conditional Sentences Blitz",
+      "topic": "Conditional Sentences Shortcut",
+      "cycle": 78
+    },
+    {
+      "id": "m006",
+      "title": "NIMCET AP and GP: The Log Test Blitz!",
+      "topic": "AP and GP",
+      "cycle": 78
+    },
+    {
+      "id": "m019",
+      "title": "NIMCET Circles: Centre, Radius & Tangency Blitz!",
+      "topic": "Circles",
+      "cycle": 78
+    },
+    {
+      "id": "r035",
+      "title": "NIMCET Successive %: The Net Effect Blitz!",
+      "topic": "Percentage, ratio and averages",
+      "cycle": 78
+    },
+    {
+      "id": "c060",
+      "title": "NIMCET MS Office & Web: Shortcut Blitz!",
+      "topic": "MS Office, internet and software",
+      "cycle": 78
+    },
+    {
+      "id": "eng_sva_trick",
+      "title": "NIMCET English: Subject-Verb Agreement Blitz!",
+      "topic": "Subject-Verb Agreement Traps",
+      "cycle": 78
+    },
+    {
+      "id": "m014",
+      "title": "NIMCET Trig: General Solutions Blitz!",
+      "topic": "Trig equations",
+      "cycle": 78
+    },
+    {
+      "id": "m020",
+      "title": "NIMCET Parabola: Focal Chord & Tangent Blitz!",
+      "topic": "Parabola",
+      "cycle": 78
+    },
+    {
+      "id": "r039",
+      "title": "NIMCET Mixtures & Divisibility: Alligation & 11 Blitz!",
+      "topic": "Mixtures and number system",
+      "cycle": 78
+    },
+    {
+      "id": "c055",
+      "title": "NIMCET Networking: OSI & Protocols Blitz!",
+      "topic": "Networking basics",
+      "cycle": 78
+    },
+    {
+      "id": "eng_prepo_idiom_trick",
+      "title": "NIMCET English: Fixed Prepositions Blitz",
+      "topic": "Fixed Prepositions & High-Freq Traps",
+      "cycle": 78
+    },
+    {
+      "id": "m009",
+      "title": "NIMCET Permutations: Round & Repeat Blitz!",
+      "topic": "Circular and repeated arrangements",
+      "cycle": 78
+    },
+    {
+      "id": "m015",
+      "title": "NIMCET Trig: Sine, Cosine & Area Blitz!",
+      "topic": "Triangle rules",
+      "cycle": 78
+    },
+    {
+      "id": "r043",
+      "title": "NIMCET Directions: Pythagoras Shortest Route Blitz!",
+      "topic": "Directions",
+      "cycle": 78
+    },
+    {
+      "id": "c050",
+      "title": "NIMCET Number Systems: Base Conversions Blitz!",
+      "topic": "Number systems and binary",
+      "cycle": 78
+    },
+    {
+      "id": "m027",
+      "title": "NIMCET Integration: Even-Odd Symmetry Blitz!",
+      "topic": "Definite integration",
+      "cycle": 78
+    },
+    {
+      "id": "m018",
+      "title": "NIMCET Straight Lines: Slope & Distance Blitz!",
+      "topic": "Straight lines",
+      "cycle": 78
+    },
+    {
+      "id": "m022",
+      "title": "NIMCET Limits: L'Hopital & Standard Tricks!",
+      "topic": "Limits",
+      "cycle": 78
+    },
+    {
+      "id": "r037",
+      "title": "NIMCET Time & Work: LCM Unit Blitz!",
+      "topic": "Time and work",
+      "cycle": 78
+    },
+    {
+      "id": "c054",
+      "title": "NIMCET OS: Process vs Thread & Scheduling Blitz!",
+      "topic": "Operating system basics",
+      "cycle": 78
     }
   ],
   "used_topics": [
+    "computer|boolean algebra|logic gates",
     "computer|dbms|sql",
+    "computer|ms office & internet|ms office, internet and software",
+    "computer|networking|networking basics",
+    "computer|number systems|number systems and binary",
+    "computer|operating system|operating system basics",
+    "english|active-passive & narration|tense-backshift & modal trick",
+    "english|grammar & error spotting|subject-verb agreement traps",
+    "english|tenses & conditionals|conditional sentences shortcut",
+    "english|vocabulary & usage|fixed prepositions & high-freq traps",
+    "maths|binomial theorem|binomial expansion",
+    "maths|circles|circles",
+    "maths|conic sections|parabola",
+    "maths|integration|definite integration",
     "maths|integration|indefinite integration",
-    "reasoning|logical reasoning|coding-decoding"
+    "maths|limits & continuity|limits",
+    "maths|permutations & combinations|circular and repeated arrangements",
+    "maths|sequences & series|ap and gp",
+    "maths|sets, relations & functions|sets and venn counting",
+    "maths|straight lines|straight lines",
+    "maths|trigonometry|triangle rules",
+    "maths|trigonometry|trig equations",
+    "reasoning|logical reasoning|coding-decoding",
+    "reasoning|logical reasoning|directions",
+    "reasoning|logical reasoning|number series",
+    "reasoning|quant aptitude|mixtures and number system",
+    "reasoning|quant aptitude|percentage, ratio and averages",
+    "reasoning|quant aptitude|time and work"
   ],
   "used_sigs": [
     "001623e8fb5b",
@@ -30189,6 +30389,7 @@
     "24f685e47844",
     "2501df586ad9",
     "251772d00e68",
+    "2540417f660d",
     "254488883a79",
     "2553adcd8066",
     "2562412f5d0b",
@@ -30374,6 +30575,7 @@
     "31b78553914a",
     "31baafa805de",
     "31c51a26b902",
+    "31cb189366b1",
     "31cf04ee0988",
     "31d2ba1c76a5",
     "31d5cbbbea9c",
@@ -31409,6 +31611,7 @@
     "80da77f56552",
     "80dfdaa70a8a",
     "80faeeb52be8",
+    "81143d1ac1de",
     "81585c5bd976",
     "8167d0737395",
     "817042e8361f",
@@ -31597,6 +31800,7 @@
     "8feba471f33b",
     "9003860c4beb",
     "901582197f79",
+    "901b91fe021c",
     "902f816e31b7",
     "9037ce2f7a8c",
     "9045ad6a3bed",
@@ -31952,6 +32156,7 @@
     "ac30b816467d",
     "ac320b1cf5f0",
     "ac57705acf2d",
+    "ac59ee6618ff",
     "ac6f99945da9",
     "acaaaf33f018",
     "acbf78367c14",
@@ -32249,6 +32454,7 @@
     "c4bcde515b57",
     "c4c415e7d475",
     "c4dcf5acf890",
+    "c4e1e99dcf4b",
     "c50e920a077d",
     "c5179096ed66",
     "c5260e5948da",
@@ -32262,6 +32468,7 @@
     "c5a2241b8c5e",
     "c5baaf94cad0",
     "c5c414fd87b1",
+    "c5e028d6bbe5",
     "c5ef5222ef64",
     "c5feabfc9042",
     "c6028bf6a6af",
@@ -32502,6 +32709,7 @@
     "d6e25316e442",
     "d7147575e9df",
     "d76aa39a5b8b",
+    "d76f732104b3",
     "d777e19e48e7",
     "d779716960ac",
     "d7c814eab2e6",
@@ -32668,6 +32876,7 @@
     "e370fcb551fa",
     "e387f9431398",
     "e395b5e7e02c",
+    "e3a349b688bb",
     "e3ac4bd09a51",
     "e3b23bce57f8",
     "e3c9205cf192",
@@ -32908,6 +33117,7 @@
     "f6805caa27a5",
     "f68c1d250e37",
     "f68cf62a4b7b",
+    "f68ff10bbd21",
     "f692493e407a",
     "f693a6c1ecef",
     "f69774c803cd",

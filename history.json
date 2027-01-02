@@ -1,6 +1,6 @@
 {
   "cycle": 79,
-  "total": 5058,
+  "total": 5083,
   "done": [
     "m022",
     "m005",
@@ -40,7 +40,32 @@
     "m010",
     "m034",
     "r037",
-    "c054"
+    "c054",
+    "m020",
+    "m011",
+    "m008",
+    "r038",
+    "c059",
+    "m009",
+    "m016",
+    "m025",
+    "r043",
+    "c060",
+    "r049",
+    "m004",
+    "m032",
+    "r048",
+    "c050",
+    "m023",
+    "m028",
+    "m002",
+    "r041",
+    "m014",
+    "r042",
+    "m003",
+    "m026",
+    "r047",
+    "m033"
   ],
   "titles": [
     {
@@ -30363,15 +30388,168 @@
       "title": "NIMCET OS: Process vs Thread & Scheduling Blitz!",
       "topic": "Operating system basics",
       "cycle": 79
+    },
+    {
+      "id": "m020",
+      "title": "NIMCET Conic Sections: Parabola Property & Shortcut Blitz!",
+      "topic": "Parabola",
+      "cycle": 79
+    },
+    {
+      "id": "m011",
+      "title": "NIMCET Matrices: Transpose, Adjoint & Inverse Blitz!",
+      "topic": "Matrices basics",
+      "cycle": 79
+    },
+    {
+      "id": "m008",
+      "title": "NIMCET P&C: Permutation vs Combination Blitz!",
+      "topic": "Permutations and combinations",
+      "cycle": 79
+    },
+    {
+      "id": "r038",
+      "title": "NIMCET Speed: Relative & Average Speed Blitz!",
+      "topic": "Speed, distance and time",
+      "cycle": 79
+    },
+    {
+      "id": "c059",
+      "title": "NIMCET Data Structures: Stack Queue & Tree Blitz!",
+      "topic": "Data structures basics",
+      "cycle": 79
+    },
+    {
+      "id": "m009",
+      "title": "NIMCET P&C: Circular & Repeated Arrangements Blitz!",
+      "topic": "Circular and repeated arrangements",
+      "cycle": 79
+    },
+    {
+      "id": "m016",
+      "title": "NIMCET Inverse Trig: Range & Shortcut Blitz!",
+      "topic": "Inverse trig functions",
+      "cycle": 79
+    },
+    {
+      "id": "m025",
+      "title": "NIMCET AOD: Tangents & Extrema Blitz!",
+      "topic": "Applications of derivatives",
+      "cycle": 79
+    },
+    {
+      "id": "r043",
+      "title": "NIMCET Directions: Pythagoras & Shortest Path Blitz!",
+      "topic": "Directions",
+      "cycle": 79
+    },
+    {
+      "id": "c060",
+      "title": "NIMCET MS Office & Web: Shortcuts & Software Blitz!",
+      "topic": "MS Office, internet and software",
+      "cycle": 79
+    },
+    {
+      "id": "r049",
+      "title": "NIMCET Data Sufficiency: Direct Deduction Blitz!",
+      "topic": "Data sufficiency and deduction",
+      "cycle": 79
+    },
+    {
+      "id": "m004",
+      "title": "NIMCET Quadratics: Roots & Discriminant Blitz!",
+      "topic": "Quadratic equations",
+      "cycle": 79
+    },
+    {
+      "id": "m032",
+      "title": "NIMCET Probability: Bayes Theorem Blitz!",
+      "topic": "Probability",
+      "cycle": 79
+    },
+    {
+      "id": "r048",
+      "title": "NIMCET Data Interpretation: Table Reading & Approximation Bl",
+      "topic": "Data interpretation",
+      "cycle": 79
+    },
+    {
+      "id": "c050",
+      "title": "NIMCET Number Systems: Base Conversions Blitz",
+      "topic": "Number systems and binary",
+      "cycle": 79
+    },
+    {
+      "id": "m023",
+      "title": "NIMCET Calculus: Continuity vs Differentiability Blitz!",
+      "topic": "Continuity and differentiability",
+      "cycle": 79
+    },
+    {
+      "id": "m028",
+      "title": "NIMCET Area Blitz: Curves Setup & Shortcut",
+      "topic": "Area under curves",
+      "cycle": 79
+    },
+    {
+      "id": "m002",
+      "title": "NIMCET Relations & Functions Blitz!",
+      "topic": "Relations and functions",
+      "cycle": 79
+    },
+    {
+      "id": "r041",
+      "title": "NIMCET Coding: Letter Shift & Opposites Blitz!",
+      "topic": "Coding-decoding",
+      "cycle": 79
+    },
+    {
+      "id": "m014",
+      "title": "NIMCET Trig Equations: General Solutions Blitz!",
+      "topic": "Trig equations",
+      "cycle": 79
+    },
+    {
+      "id": "r042",
+      "title": "NIMCET Blood Relations: Family Tree Symbols Blitz!",
+      "topic": "Blood relations",
+      "cycle": 79
+    },
+    {
+      "id": "m003",
+      "title": "NIMCET Complex Numbers: Modulus & De Moivre Blitz!",
+      "topic": "Complex numbers",
+      "cycle": 79
+    },
+    {
+      "id": "m026",
+      "title": "NIMCET Calculus: Indefinite Integration Blitz!",
+      "topic": "Indefinite integration",
+      "cycle": 79
+    },
+    {
+      "id": "r047",
+      "title": "NIMCET Venn Diagrams: Circle Overlaps & Elimination Blitz!",
+      "topic": "Venn diagrams",
+      "cycle": 79
+    },
+    {
+      "id": "m033",
+      "title": "NIMCET Statistics: Mean, Variance & Shift Blitz!",
+      "topic": "Statistics",
+      "cycle": 79
     }
   ],
   "used_topics": [
     "computer|boolean algebra|boolean algebra",
     "computer|boolean algebra|logic gates",
     "computer|computer organization|computer organization",
+    "computer|data structures|data structures basics",
     "computer|dbms|dbms basics",
     "computer|dbms|sql",
+    "computer|ms office & internet|ms office, internet and software",
     "computer|networking|networking basics",
+    "computer|number systems|number systems and binary",
     "computer|operating system|operating system basics",
     "computer|programming|programming concepts in c",
     "english|active-passive & narration|tense-backshift & modal trick",
@@ -30379,31 +30557,53 @@
     "english|tenses & conditionals|conditional sentences shortcut",
     "english|vocabulary & usage|fixed prepositions & high-freq traps",
     "maths|3d geometry|three dimensional geometry",
+    "maths|area & differential equations|area under curves",
     "maths|area & differential equations|differential equations",
     "maths|binomial theorem|binomial expansion",
     "maths|circles|circles",
+    "maths|complex numbers & quadratics|complex numbers",
     "maths|complex numbers & quadratics|inequalities",
+    "maths|complex numbers & quadratics|quadratic equations",
     "maths|conic sections|ellipse and hyperbola",
+    "maths|conic sections|parabola",
+    "maths|differentiation|applications of derivatives",
     "maths|differentiation|differentiation rules",
     "maths|heights & distances|heights and distances",
     "maths|integration|definite integration",
+    "maths|integration|indefinite integration",
+    "maths|inverse trigonometry|inverse trig functions",
+    "maths|limits & continuity|continuity and differentiability",
     "maths|limits & continuity|limits",
     "maths|mathematical reasoning|mathematical reasoning",
     "maths|matrices & determinants|determinants",
+    "maths|matrices & determinants|matrices basics",
+    "maths|permutations & combinations|circular and repeated arrangements",
+    "maths|permutations & combinations|permutations and combinations",
+    "maths|probability & statistics|probability",
+    "maths|probability & statistics|statistics",
     "maths|sequences & series|am-gm-hm",
     "maths|sequences & series|ap and gp",
+    "maths|sets, relations & functions|relations and functions",
     "maths|sets, relations & functions|sets and venn counting",
     "maths|straight lines|straight lines",
     "maths|trigonometry|triangle rules",
+    "maths|trigonometry|trig equations",
     "maths|trigonometry|trig identities",
     "maths|vectors|vectors",
+    "reasoning|data interpretation|data interpretation",
+    "reasoning|data interpretation|data sufficiency and deduction",
+    "reasoning|logical reasoning|blood relations",
+    "reasoning|logical reasoning|coding-decoding",
+    "reasoning|logical reasoning|directions",
     "reasoning|logical reasoning|number series",
     "reasoning|logical reasoning|puzzles",
     "reasoning|logical reasoning|seating arrangement",
     "reasoning|logical reasoning|syllogisms",
+    "reasoning|logical reasoning|venn diagrams",
     "reasoning|quant aptitude|mixtures and number system",
     "reasoning|quant aptitude|percentage, ratio and averages",
     "reasoning|quant aptitude|profit, loss, si and ci",
+    "reasoning|quant aptitude|speed, distance and time",
     "reasoning|quant aptitude|time and work"
   ],
   "used_sigs": [
@@ -30504,6 +30704,7 @@
     "082be5ab332f",
     "08515bc6d19f",
     "085dd7a397ee",
+    "0867b5b4a54c",
     "08683b6d46c5",
     "089cb12c218b",
     "08a93f8f8647",
@@ -30958,6 +31159,7 @@
     "2b8440b4573f",
     "2bb5c89445dc",
     "2bdb271a852c",
+    "2be862d01d7f",
     "2bea5145d93b",
     "2befeb01ad76",
     "2bf4abc69fff",
@@ -31231,6 +31433,7 @@
     "3dde8c512e6c",
     "3de5208c9351",
     "3de77e17199d",
+    "3df443c94b38",
     "3e0c8eea7fa5",
     "3e13b5da1606",
     "3e29dad50c85",
@@ -31425,6 +31628,7 @@
     "4beec6c35152",
     "4bf25449d7eb",
     "4bf643497765",
+    "4bf661e32cb8",
     "4bfb6d25a2b6",
     "4c0463882515",
     "4c0645ac1780",
@@ -31437,6 +31641,7 @@
     "4c51ee3a5860",
     "4c5fe525d0c8",
     "4c760d2a0bc7",
+    "4c89fd4ec595",
     "4cac1c2a23a9",
     "4cdeff141193",
     "4cec7e9eb104",
@@ -31815,6 +32020,7 @@
     "69dc57fe2ed7",
     "69dfa1ee7f2c",
     "69f01434e4be",
+    "69fde5afc533",
     "6a1c3b7e3c3f",
     "6a22d4e41df2",
     "6a2f2a527143",
@@ -32056,6 +32262,7 @@
     "7d1e0ee736cb",
     "7d2314cc0c0c",
     "7d334bd6164c",
+    "7d3a7e8ba6ef",
     "7d87d7917ea0",
     "7d9c1bc191af",
     "7da603253b7d",
@@ -32336,6 +32543,7 @@
     "92479b2a6f8a",
     "924b5ce794fc",
     "925478503c8a",
+    "9254cc1ec4bb",
     "9264ae8744bd",
     "9267230c823b",
     "929807c301b4",
@@ -33401,6 +33609,7 @@
     "e4d3d4e71d6d",
     "e4e0157b96d5",
     "e5107f0d3911",
+    "e513e2ceb617",
     "e51fc006dda6",
     "e5a54ba55aa3",
     "e5a939c77c98",
@@ -33710,6 +33919,7 @@
     "fc88812609ea",
     "fc95f4295c53",
     "fc9dc0ef8622",
+    "fcade2cb83ff",
     "fcb2256c14d2",
     "fcbfebd2cc5a",
     "fcd3f425f88c",
